@@ -1,5 +1,87 @@
+### 1. Archivo `CITATION.cff`
+
+```yaml
+cff-version: 1.2.0
+message: >-
+  If you use this software in your research, please cite both the repository
+  (using the Zenodo DOI once minted) and the accompanying manuscript below.
+type: software
+title: >-
+  Create Your Infinity: A Unified Vectorized Framework for Reproducible
+  Interactive Exploration of Escape-Time, Root-Finding, and Chaotic Dynamical
+  Fractals in Computational Notebooks
+version: "3.3-audit"
+
+authors:
+  - family-names: "Hernández-Gómez"
+    given-names: "Fernando José"
+    orcid: "https://orcid.org/0000-0002-5132-2769"
+    affiliation: >-
+      Keiser University Latin American Campus (KULAC–San Marcos);
+      Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)
+
+# doi: "10.5281/zenodo.XXXXXXX" # [PENDING: Uncomment and fill in once Zenodo mints the DOI]
+# date-released: "2026-12-15"   # [PENDING: Set the exact release date on Zenodo (YYYY-MM-DD)]
+
+abstract: >-
+  This repository provides the companion software for the manuscript submitted
+  to the Revista de la Academia Colombiana de Ciencias Exactas, Físicas y
+  Naturales. Built as a self-contained computational notebook, the framework
+  brings together nineteen fractals across three complexity classes
+  (escape-time, root-finding/rational, and chaotic density/IFS) within a single
+  vectorized NumPy engine and an interactive ipywidgets interface. Key
+  components include a compact active-set kernel (achieving a ×3.79 median
+  speedup over full-plane evaluation across N=50 runs), a warm-start strategy
+  for strange attractors (×1.16 median speedup, reducing samples from 180k to
+  150k), and a float32 vs. float64 precision ablation (×1.83 speedup). To
+  ensure reliability, a numerical-fidelity protocol verifies bit-exact
+  equivalence under explicit hypotheses (H1)–(H4)—an approach that uncovered a
+  visually imperceptible survivor-state defect during testing. The suite also
+  incorporates a pilot implementation of an adaptive compaction policy
+  (Algorithm 3), a multiresolution box-counting analysis of Julia sets offering
+  a constructive negative result for Ruelle's expansion, and a Lucas-parity
+  benchmark. All experiments use fixed random seeds and frozen statistical
+  outputs (in verification/) to support full reproducibility.
+
+keywords:
+  - fractals
+  - escape-time algorithms
+  - active-set kernel
+  - box-counting dimension
+  - NumPy
+  - reproducibility
+  - scientific software engineering
+
+license: MIT
+repository-code: "https://github.com/matematicas521GitHub/create-your-infinity"
+url: "https://github.com/matematicas521GitHub/create-your-infinity"
+
+preferred-citation:
+  type: article
+  title: >-
+    Un marco vectorizado unificado para la exploración interactiva y
+    reproducible de fractales de tiempo de escape, búsqueda de raíces y dinámica
+    caótica
+  authors:
+    - family-names: "Hernández-Gómez"
+      given-names: "Fernando José"
+      orcid: "https://orcid.org/0000-0002-5132-2769"
+      affiliation: >-
+        Keiser University Latin American Campus (KULAC–San Marcos);
+        Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)
+  journal: >-
+    Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales
+  # year: 2026 # [PENDING: Uncomment upon publication]
+  # doi: ""    # [PENDING: Add the journal DOI upon publication]
+
+```
+
+---
+
+### 2. Archivo `README.md`
+
 ```markdown
-# Create Your Infinity (v3.3-audit)
+# Create Your Infinity (v3.3)
 
 **A unified, notebook-native vectorized framework for reproducible interactive exploration of escape-time, root-finding, and chaotic dynamical fractals.**
 
@@ -124,12 +206,5 @@ Email: `matematicas527@gmail.com` | ORCID: [0000-0002-5132-2769](https://orcid.o
 ## License
 
 This project is released under the MIT License. See the LICENSE file for full details.
-
-```
-
-### Mejoras clave aplicadas respecto a tu borrador anterior:
-1. **Sincronización de versión:** El título principal ahora refleja `Create Your Infinity (v3.3-audit)` para coincidir exactamente con el campo `version: "3.3-audit"` de `CITATION.cff`.
-2. **Integridad de la tabla en GitHub:** Se reemplazó el bloque `\begin{align*}` multilínea y las barras `|` sin escapar (`\|A_k\|`, `\|c\|`) por `\lvert A_k \rvert` y `\lvert c \rvert`, evitando que el parser de GitHub rompa las columnas.
-3. **Bloque BibTeX listo para usar:** Se añadieron las entradas `@software` y `@article` debajo de *How to Cite* para que cualquier investigador copie la cita en un clic.
 
 ```
