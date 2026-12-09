@@ -72,6 +72,7 @@ Every benchmark uses **$N = 50$ runs** per configuration at $800 \times 560$ pix
 ├── .zenodo.json                         # Zenodo archive metadata
 ├── requirements.txt                     # Pinned Python dependencies
 └── LICENSE                              # MIT License
+```
 
 Quickstart
 1. Google Colab (zero installation)
