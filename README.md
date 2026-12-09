@@ -1,3 +1,4 @@
+```markdown
 # Create Your Infinity (v3.3-audit)
 
 **A unified, notebook-native vectorized framework for reproducible interactive exploration of escape-time, root-finding, and chaotic dynamical fractals.**
@@ -11,9 +12,15 @@ Companion software for the manuscript *"Un marco vectorizado unificado para la e
 
 ## Overview
 
-Nineteen fractals across three complexity classes — **escape-time**, **root-finding/rational**, and **chaotic density/IFS** — are integrated into a single vectorized NumPy engine (`f33_core.py`). The repository bundles an interactive **ipywidgets UI** (`f33_ui.py`) and a **gallery renderer** (`f33_galeria.py`) inside a self-contained Jupyter/Colab notebook.
+**Create Your Infinity** integrates **19 fractal systems across three computational complexity classes** into a single vectorized NumPy engine (`f33_core.py`), paired with an interactive **ipywidgets UI** (`f33_ui.py`) and a **gallery renderer** (`f33_galeria.py`) inside a self-contained Jupyter/Colab notebook.
 
-Beyond visual rendering, this framework operates as a **metrological instrument** for computational dynamics: it makes numerical fidelity, spatial resolution, and algorithmic efficiency simultaneously observable under identical instrumentation.
+Beyond visual exploration, the framework functions as a **metrological instrument** for computational dynamics—making numerical fidelity, spatial resolution, and algorithmic efficiency simultaneously observable under controlled instrumentation.
+
+| Complexity Class | Computational Paradigm |
+| :--- | :--- |
+| **1. Escape-Time** | Compact active-set iteration over polynomial, transcendental, and non-analytic maps (Mandelbrot, Julia, Burning Ship, Tricorn, Phoenix, etc.). |
+| **2. Root-Finding & Rational** | Basin-of-attraction and critical-orbit dynamics (Newton–Raphson, Halley, Nova, Magnet). |
+| **3. Chaotic Density & IFS** | Trajectory histogramming and contractive affine systems with warm-start transient skipping (Lorenz, Rössler, Clifford, Henon, Lyapunov, Barnsley Fern). |
 
 ## Key Engineering Results
 
@@ -46,11 +53,29 @@ All benchmarks are evaluated over **$N = 50$ runs** per configuration at $800 \t
 ├── figs/                                # Publication figures (300 dpi PNG)
 └── tmp/                                 # Local scratch directory generated during experiment runs
 
+```
+
+## Quickstart
+
+### 1. Google Colab (Zero Install)
+
+Click the **Open in Colab** badge at the top of this page, or open directly via:
+
+`File → Open notebook → GitHub → matematicas521GitHub/create-your-infinity`
+
+### 2. Local Installation (Python ≥ 3.10)
+
+```bash
 git clone https://github.com/matematicas521GitHub/create-your-infinity.git
 cd create-your-infinity
 pip install -r requirements.txt
 jupyter lab notebooks/CREATE_YOUR_INFINITY_3.3_MathFest.ipynb
 
+```
+
+### 3. Validation Suites
+
+```bash
 python tests/test_presets.py       # Applies every UI preset and mounts the check sheet
 python tests/test_render.py        # Verifies render pipeline sanity
 python tests/test_candidatos.py    # Tests candidate fractals
@@ -58,6 +83,22 @@ python tests/test_notebook_e2e.py  # Runs end-to-end notebook execution
 python tests/test_ui.py            # Tests legacy v3.2 UI
 python tests/test_ui_33.py         # Tests v3.3 UI
 
+```
+
+## Reproducibility & FAIR Compliance
+
+This repository adheres to the FAIR principles for research software:
+
+* **Frozen verification data:** `verification/` archives the exact JSON, CSV, and log artifacts supporting every statistical claim in the manuscript (benchmark statistics, decay fits, warm-start metrics, fidelity checks, Lucas IQR, and the Algorithm 3 pilot).
+* **Deterministic seeds:** All stochastic routines (auto-framing clouds, IFS point clouds) use fixed, documented random seeds (`seed=7`, `seed=3`, `seed=5`, etc.).
+* **Bit-exact protocol:** `experiments/pilot_alg3.py` reproduces the Algorithm 3 pilot (`m_min=1`, `m_max=10`, `ρ_min=0.95`) and verifies bit-exactness against the published reference kernel.
+* **Figure regeneration:** Experiment scripts write temporary outputs to `tmp/`, and publication figures are regenerated into `figs/` via `experiments/paper_figs.py`.
+
+## How to Cite
+
+If you use this software in your research, please cite both the software archive and the companion manuscript. Machine-readable metadata is available in `CITATION.cff` and `.zenodo.json`.
+
+```bibtex
 @software{hernandez_gomez_2026_create_your_infinity,
   author       = {Hernández-Gómez, Fernando José},
   title        = {{Create Your Infinity: A Unified Vectorized Framework for Reproducible Interactive Exploration of Escape-Time, Root-Finding, and Chaotic Dynamical Fractals in Computational Notebooks}},
@@ -76,12 +117,22 @@ python tests/test_ui_33.py         # Tests v3.3 UI
   note         = {Submitted}
 }
 
-Contact
-Fernando José Hernández-Gómez
+```
+
+## Contact
+
+**Fernando José Hernández-Gómez**
 
 Keiser University Latin American Campus (KULAC–San Marcos) & Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)
 
-Email: matematicas527@gmail.com | ORCID: 0000-0002-5132-2769
+Email: `matematicas527@gmail.com` | ORCID: [0000-0002-5132-2769](https://orcid.org/0000-0002-5132-2769)
 
-License
-This project is released under the MIT License. See the LICENSE file for full details.
+## License
+
+This project is released under the MIT License. See LICENSE for full details.
+
+```
+
+> **Tip al copiar:** Usa el botón **Copiar** de la esquina superior derecha del bloque de código anterior para evitar que el navegador elimine las triples comillas invertidas (```` ``` ````) de las secciones internas.
+
+```
