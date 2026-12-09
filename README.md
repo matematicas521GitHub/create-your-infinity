@@ -1,3 +1,122 @@
+### 1. Archivo: `CITATION.cff`
+
+```yaml
+cff-version: 1.2.0
+message: >-
+  If you use this software in your research, please cite both the repository
+  (using the Zenodo DOI once minted) and the accompanying manuscript below.
+type: software
+title: >-
+  Create Your Infinity: A Unified Vectorized Framework for Reproducible
+  Interactive Exploration of Escape-Time, Root-Finding, and Chaotic Dynamical
+  Fractals in Computational Notebooks
+version: "3.3-audit"
+
+authors:
+  - family-names: "Hernández-Gómez"
+    given-names: "Fernando José"
+    orcid: "https://orcid.org/0000-0002-5132-2769"
+    affiliation: >-
+      Keiser University Latin American Campus (KULAC–San Marcos);
+      Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)
+
+# doi: "10.5281/zenodo.XXXXXXX" # [PENDING: Uncomment and fill in once Zenodo mints the DOI]
+# date-released: "2026-12-09"   # [PENDING: Set the exact release date on Zenodo (YYYY-MM-DD)]
+
+abstract: >-
+  Software companion of the manuscript submitted to the Revista de la Academia
+  Colombiana de Ciencias Exactas, Físicas y Naturales (RACCEFYN). Integrates
+  nineteen fractals across three complexity classes (escape-time,
+  root-finding/rational, chaotic density/IFS) in a single vectorized NumPy
+  engine with an interactive ipywidgets UI. Includes a compact active-set
+  kernel (median speedup ×3.79 over full-plane, N=50), a warm-start strategy
+  for strange attractors (median ×1.16, 180k→150k samples), and a float32
+  vs. float64 ablation (×1.83). The numerical-fidelity protocol proves
+  bit-exact equivalence under explicit hypotheses (H1)–(H4) and successfully
+  detected a visually invisible survivor-state defect. Also features a pilot
+  of the adaptive compaction policy (Algorithm 3), a multiresolution
+  box-counting characterization of Julia sets (constructive negative result
+  for Ruelle's expansion), and a Lucas-parity benchmark. Fixed seeds and
+  frozen statistical outputs (verification/) support full replication.
+
+keywords:
+  - fractals
+  - escape-time algorithms
+  - active-set kernel
+  - box-counting dimension
+  - NumPy
+  - reproducibility
+  - scientific software engineering
+
+license: MIT
+repository-code: "https://github.com/matematicas521GitHub/create-your-infinity"
+url: "https://github.com/matematicas521GitHub/create-your-infinity"
+
+preferred-citation:
+  type: article
+  title: >-
+    Un marco vectorizado unificado para la exploración interactiva y
+    reproducible de fractales de tiempo de escape, búsqueda de raíces y dinámica
+    caótica
+  authors:
+    - family-names: "Hernández-Gómez"
+      given-names: "Fernando José"
+      orcid: "https://orcid.org/0000-0002-5132-2769"
+      affiliation: >-
+        Keiser University Latin American Campus (KULAC–San Marcos);
+        Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)
+  journal: >-
+    Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales
+  # year: 2026 # [PENDING: Uncomment upon publication]
+  # doi: ""    # [PENDING: Add the journal DOI upon publication]
+
+```
+
+---
+
+### 2. Archivo: `.zenodo.json`
+
+```json
+{
+  "title": "Create Your Infinity: A Unified Vectorized Framework for Reproducible Interactive Exploration of Escape-Time, Root-Finding, and Chaotic Dynamical Fractals in Computational Notebooks",
+  "version": "3.3-audit",
+  "upload_type": "software",
+  "description": "Software companion of the manuscript submitted to the Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales (RACCEFYN). Integrates nineteen fractals across three complexity classes (escape-time, root-finding/rational, chaotic density/IFS) in a single vectorized NumPy engine with an interactive ipywidgets UI. Includes a compact active-set kernel (median speedup ×3.79 over full-plane, N=50), a warm-start strategy for strange attractors (median ×1.16, 180k→150k samples), and a float32 vs. float64 ablation (×1.83). The numerical-fidelity protocol proves bit-exact equivalence under explicit hypotheses (H1)–(H4) and successfully detected a visually invisible survivor-state defect. Also features a pilot of the adaptive compaction policy (Algorithm 3), a multiresolution box-counting characterization of Julia sets (constructive negative result for Ruelle's expansion), and a Lucas-parity benchmark. Fixed seeds and frozen statistical outputs (verification/) support full replication.",
+  "creators": [
+    {
+      "name": "Hernández-Gómez, Fernando José",
+      "affiliation": "Keiser University Latin American Campus (KULAC–San Marcos); Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)",
+      "orcid": "0000-0002-5132-2769"
+    }
+  ],
+  "keywords": [
+    "fractals",
+    "escape-time algorithms",
+    "active-set kernel",
+    "box-counting dimension",
+    "NumPy",
+    "reproducibility",
+    "scientific software engineering"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/matematicas521GitHub/create-your-infinity",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
+
+```
+
+---
+
+### 3. Archivo: `README.md`
+
+```markdown
 # Create Your Infinity (v3.3-audit)
 
 **A unified, notebook-native vectorized framework for reproducible interactive exploration of escape-time, root-finding, and chaotic dynamical fractals.**
@@ -46,11 +165,29 @@ All benchmarks are evaluated over **$N = 50$ runs** per configuration at $800 \t
 ├── figs/                                # Publication figures (300 dpi PNG)
 └── tmp/                                 # Local scratch directory generated during experiment runs
 
+```
+
+## Quickstart
+
+### 1. Google Colab (Zero Install)
+
+Click the **Open in Colab** badge at the top of this page, or open the notebook directly via:
+
+`File → Open notebook → GitHub → matematicas521GitHub/create-your-infinity`
+
+### 2. Local Installation (Python ≥ 3.10)
+
+```bash
 git clone [https://github.com/matematicas521GitHub/create-your-infinity.git](https://github.com/matematicas521GitHub/create-your-infinity.git)
 cd create-your-infinity
 pip install -r requirements.txt
 jupyter lab notebooks/CREATE_YOUR_INFINITY_3.3_MathFest.ipynb
 
+```
+
+### 3. Validation Suites
+
+```bash
 python tests/test_presets.py       # Applies every UI preset and mounts the check sheet
 python tests/test_render.py        # Verifies render pipeline sanity
 python tests/test_candidatos.py    # Tests candidate fractals
@@ -58,6 +195,22 @@ python tests/test_notebook_e2e.py  # Runs end-to-end notebook execution
 python tests/test_ui.py            # Tests legacy v3.2 UI
 python tests/test_ui_33.py         # Tests v3.3 UI
 
+```
+
+## Reproducibility & FAIR Compliance
+
+This repository adheres to the FAIR principles for research software:
+
+* **Frozen verification data:** The `verification/` directory archives the exact JSON, CSV, and log artifacts supporting every statistical claim in the manuscript (benchmark statistics, decay fits, warm-start metrics, fidelity checks, Lucas IQR, and the Algorithm 3 pilot).
+* **Deterministic seeds:** All stochastic routines (auto-framing clouds, IFS point clouds) use fixed, documented random seeds (`seed=7`, `seed=3`, `seed=5`, etc.).
+* **Bit-exact protocol:** `experiments/pilot_alg3.py` reproduces the Algorithm 3 pilot (`m_min=1`, `m_max=10`, `ρ_min=0.95`) and verifies bit-exactness against the published reference kernel.
+* **Figure regeneration:** Experiment scripts write temporary outputs to `tmp/`, and all publication figures are regenerated into `figs/` via `experiments/paper_figs.py`.
+
+## How to Cite
+
+If you use this software in your research, please cite both the software archive and the companion manuscript. Machine-readable metadata is available in `CITATION.cff` and `.zenodo.json`.
+
+```bibtex
 @software{hernandez_gomez_2026_create_your_infinity,
   author       = {Hernández-Gómez, Fernando José},
   title        = {{Create Your Infinity: A Unified Vectorized Framework for Reproducible Interactive Exploration of Escape-Time, Root-Finding, and Chaotic Dynamical Fractals in Computational Notebooks}},
@@ -75,3 +228,21 @@ python tests/test_ui_33.py         # Tests v3.3 UI
   year         = {2026},
   note         = {Submitted}
 }
+
+```
+
+## Contact
+
+**Fernando José Hernández-Gómez**
+
+Keiser University Latin American Campus (KULAC–San Marcos) & Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)
+
+Email: `matematicas527@gmail.com` | ORCID: [0000-0002-5132-2769](https://orcid.org/0000-0002-5132-2769)
+
+## License
+
+This project is released under the MIT License. See the LICENSE file for full details.
+
+```
+
+```
