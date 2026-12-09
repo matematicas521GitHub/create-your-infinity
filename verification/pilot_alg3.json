@@ -1,0 +1,98 @@
+{
+  "protocolo": {
+    "W": 800,
+    "H": 560,
+    "N": 50,
+    "rho_min": 0.95,
+    "m_min": 1,
+    "m_max": 10,
+    "variante_A": "kernel publicado (compacta cada iteracion)",
+    "variante_B": "Algoritmo 3 (compactacion diferida)"
+  },
+  "escenas": [
+    {
+      "escena": "Mandelbrot estandar (k_max=150)",
+      "A": {
+        "mean": 0.2026872206400367,
+        "ci95": 0.006581070761521765,
+        "median": 0.2133717780002371
+      },
+      "B": {
+        "mean": 0.16178953655999068,
+        "ci95": 0.00576515601341806,
+        "median": 0.17128412050033148
+      },
+      "Full": {
+        "mean": 0.5750145735399564,
+        "ci95": 0.018758411113613812,
+        "median": 0.601999670499481
+      },
+      "ratio_A_sobre_B": 1.2457183852009455,
+      "p_mannwhitney": 4.4941117210027106e-08,
+      "bit_exact": true,
+      "compactaciones_B": 24
+    },
+    {
+      "escena": "Mandelbrot profundo (-0.745+0.113j, s=0.06, k_max=300)",
+      "A": {
+        "mean": 0.783707056819967,
+        "ci95": 0.03145009076862959,
+        "median": 0.7180421610000849
+      },
+      "B": {
+        "mean": 0.5865349818199865,
+        "ci95": 0.023310136529383248,
+        "median": 0.5377754619998996
+      },
+      "Full": {
+        "mean": 0.9306836183799533,
+        "ci95": 0.03668657101085286,
+        "median": 0.8521013529998527
+      },
+      "ratio_A_sobre_B": 1.3352081151672535,
+      "p_mannwhitney": 7.714990690467322e-13,
+      "bit_exact": true,
+      "compactaciones_B": 32
+    },
+    {
+      "escena": "Newton z^3-1 (k_max=300)",
+      "A": {
+        "mean": 0.12301074166001853,
+        "ci95": 0.0036908193553792166,
+        "median": 0.11638555700028519
+      },
+      "B": {
+        "mean": 0.15689054712001962,
+        "ci95": 0.0050511049693185905,
+        "median": 0.14890152749967456
+      },
+      "Full": {
+        "mean": 8.20021121885993,
+        "ci95": 0.16205586105424202,
+        "median": 7.930028800999935
+      },
+      "ratio_A_sobre_B": 0.781627690156097,
+      "p_mannwhitney": 1.5145862172334406e-16,
+      "bit_exact": true,
+      "compactaciones_B": 36
+    },
+    {
+      "escena": "Popcorn (control Clase 3, sin escape)",
+      "A": {
+        "mean": 0.9779649432400038,
+        "ci95": 0.005099108945096908,
+        "median": 0.9734373955002411
+      },
+      "B": {
+        "mean": 0.9774795993600855,
+        "ci95": 0.005583074887049465,
+        "median": 0.975393011000051
+      },
+      "Full": null,
+      "ratio_A_sobre_B": 0.9979950486852424,
+      "p_mannwhitney": null,
+      "bit_exact": null,
+      "compactaciones_B": null
+    }
+  ]
+}

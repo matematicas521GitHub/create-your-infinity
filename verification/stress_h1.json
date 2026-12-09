@@ -1,0 +1,61 @@
+{
+ "ops_by_length": {
+  "1000": {
+   "z2c": true,
+   "abs2": true,
+   "sqrt": true,
+   "loglog": true
+  },
+  "10000": {
+   "z2c": true,
+   "abs2": true,
+   "sqrt": true,
+   "loglog": true
+  },
+  "100000": {
+   "z2c": true,
+   "abs2": true,
+   "sqrt": true,
+   "loglog": true
+  },
+  "1000000": {
+   "z2c": true,
+   "abs2": true,
+   "sqrt": true,
+   "loglog": true
+  }
+ },
+ "alignment_bytes": {
+  "0": false,
+  "16": false,
+  "32": false,
+  "64": false
+ },
+ "stride": true,
+ "permutation": true,
+ "nan_semantics": {
+  "escaped_mask": [
+   false,
+   true
+  ],
+  "note": "NaN clasificado como superviviente (comparaci\u00f3n False)"
+ },
+ "kernel_bitexact_vs_scalar": {
+  "128x90": {
+   "Mandelbrot": true,
+   "Julia": true
+  },
+  "160x112": {
+   "Mandelbrot": true,
+   "Julia": true
+  },
+  "240x168": {
+   "Mandelbrot": true,
+   "Julia": true
+  }
+ },
+ "kernel_h1": {
+  "permutation": true,
+  "stride_kernel": true
+ }
+}

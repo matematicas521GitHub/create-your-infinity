@@ -1,0 +1,40 @@
+
+== Mandelbrot estandar (k_max=150) ==
+   bit-exact A vs B: True
+   rep 0/50  A=0.227s B=0.179s
+   rep 10/50  A=0.162s B=0.125s
+   rep 20/50  A=0.215s B=0.185s
+   rep 30/50  A=0.223s B=0.172s
+   rep 40/50  A=0.214s B=0.169s
+   A med=0.213s  B med=0.171s  A/B=1.246  p=4.4941117210027106e-08
+   Full med=0.602s  (A/Full=0.354, B/Full=0.285)
+
+== Mandelbrot profundo (-0.745+0.113j, s=0.06, k_max=300) ==
+   bit-exact A vs B: True
+   rep 0/50  A=0.965s B=0.710s
+   rep 10/50  A=0.968s B=0.738s
+   rep 20/50  A=0.711s B=0.528s
+   rep 30/50  A=0.714s B=0.529s
+   rep 40/50  A=0.713s B=0.530s
+   A med=0.718s  B med=0.538s  A/B=1.335  p=7.714990690467322e-13
+   Full med=0.852s  (A/Full=0.843, B/Full=0.631)
+
+== Newton z^3-1 (k_max=300) ==
+   bit-exact A vs B: True
+   rep 0/50  A=0.113s B=0.154s
+   rep 10/50  A=0.132s B=0.169s
+   rep 20/50  A=0.131s B=0.167s
+   rep 30/50  A=0.116s B=0.150s
+   rep 40/50  A=0.115s B=0.144s
+   A med=0.116s  B med=0.149s  A/B=0.782  p=1.5145862172334406e-16
+   Full med=7.930s  (A/Full=0.015, B/Full=0.019)
+
+== Popcorn (control Clase 3, sin escape) ==
+   rep 0/50  A=0.963s B=0.960s
+   rep 10/50  A=0.964s B=0.963s
+   rep 20/50  A=0.970s B=0.958s
+   rep 30/50  A=1.007s B=1.029s
+   rep 40/50  A=1.003s B=0.985s
+   A med=0.973s  B med=0.975s  A/B=0.998  p=None
+
+JSON escrito: scripts/tmp/pilot_alg3.json

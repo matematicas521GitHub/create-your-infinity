@@ -1,0 +1,263 @@
+{
+ "shapiro": {
+  "per_family": {
+   "Mandelbrot": {
+    "n": 50,
+    "p_raw": 0.0,
+    "p_log": 0.0,
+    "rej_raw": true,
+    "rej_log": true
+   },
+   "Julia": {
+    "n": 50,
+    "p_raw": 0.02595,
+    "p_log": 0.01315,
+    "rej_raw": true,
+    "rej_log": true
+   },
+   "Burning Ship": {
+    "n": 50,
+    "p_raw": 0.00324,
+    "p_log": 0.00552,
+    "rej_raw": true,
+    "rej_log": true
+   },
+   "Tricorn": {
+    "n": 50,
+    "p_raw": 0.01034,
+    "p_log": 0.01889,
+    "rej_raw": true,
+    "rej_log": true
+   },
+   "Multibrot": {
+    "n": 50,
+    "p_raw": 0.0,
+    "p_log": 1e-05,
+    "rej_raw": true,
+    "rej_log": true
+   },
+   "Celtic": {
+    "n": 50,
+    "p_raw": 0.27492,
+    "p_log": 0.56147,
+    "rej_raw": false,
+    "rej_log": false
+   },
+   "Buffalo": {
+    "n": 50,
+    "p_raw": 0.0,
+    "p_log": 0.0,
+    "rej_raw": true,
+    "rej_log": true
+   },
+   "Nova": {
+    "n": 50,
+    "p_raw": 1e-05,
+    "p_log": 5e-05,
+    "rej_raw": true,
+    "rej_log": true
+   },
+   "Magnet 1": {
+    "n": 50,
+    "p_raw": 0.0348,
+    "p_log": 0.03303,
+    "rej_raw": true,
+    "rej_log": true
+   },
+   "Newton": {
+    "n": 50,
+    "p_raw": 0.1383,
+    "p_log": 0.13848,
+    "rej_raw": false,
+    "rej_log": false
+   },
+   "Halley": {
+    "n": 50,
+    "p_raw": 0.01624,
+    "p_log": 0.01831,
+    "rej_raw": true,
+    "rej_log": true
+   },
+   "Phoenix": {
+    "n": 50,
+    "p_raw": 0.0,
+    "p_log": 1e-05,
+    "rej_raw": true,
+    "rej_log": true
+   }
+  },
+  "n_reject_raw": 10,
+  "n_reject_log": 10,
+  "claim": "raw 9/12 reject; log 0/12"
+ },
+ "jitter_ns": {
+  "sd": 7.158565257499174,
+  "n": 1000,
+  "claim": "~8 ns"
+ },
+ "lucas_sweep": {
+  "512": {
+   "lucas_ms": 0.39,
+   "pascal_ms": 1.43,
+   "ratio": 3.69
+  },
+  "1024": {
+   "lucas_ms": 1.57,
+   "pascal_ms": 3.1,
+   "ratio": 1.97
+  },
+  "2048": {
+   "lucas_ms": 8.41,
+   "pascal_ms": 6.84,
+   "ratio": 0.81
+  },
+  "4096": {
+   "lucas_ms": 40.0,
+   "pascal_ms": 17.89,
+   "ratio": 0.45
+  }
+ },
+ "boxcount_scales": {
+  "scales_div": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "fit": {
+   "0.0": {
+    "D_all12": 1.0237,
+    "D_div7": 1.0336,
+    "delta": 0.0099,
+    "R2_div": 0.99965
+   },
+   "0.2": {
+    "D_all12": 1.0296,
+    "D_div7": 1.0338,
+    "delta": 0.0041,
+    "R2_div": 0.99996
+   },
+   "-0.2": {
+    "D_all12": 1.0054,
+    "D_div7": 1.0065,
+    "delta": 0.001,
+    "R2_div": 0.99992
+   },
+   "1j": {
+    "D_all12": 1.2674,
+    "D_div7": 1.2684,
+    "delta": 0.001,
+    "R2_div": 0.99983
+   },
+   "(-1+0j)": {
+    "D_all12": 1.2273,
+    "D_div7": 1.2242,
+    "delta": -0.0031,
+    "R2_div": 0.99934
+   }
+  }
+ },
+ "boxcount_loso_resolution": {
+  "0.0": {
+   "max_delta_D": 0.0124,
+   "mean_delta_D": 0.0024
+  },
+  "0.2": {
+   "max_delta_D": 0.0025,
+   "mean_delta_D": 0.0007
+  },
+  "-0.2": {
+   "max_delta_D": 0.0035,
+   "mean_delta_D": 0.0007
+  },
+  "1j": {
+   "max_delta_D": 0.006,
+   "mean_delta_D": 0.0013
+  },
+  "(-1+0j)": {
+   "max_delta_D": 0.0168,
+   "mean_delta_D": 0.003
+  }
+ },
+ "rrb_declared_convention": {
+  "Mandelbrot": {
+   "r_rb": -1.0,
+   "p": 7.04e-18
+  },
+  "Julia": {
+   "r_rb": -1.0,
+   "p": 7.03e-18
+  },
+  "Burning Ship": {
+   "r_rb": -1.0,
+   "p": 7.04e-18
+  },
+  "Tricorn": {
+   "r_rb": -1.0,
+   "p": 7.02e-18
+  },
+  "Multibrot": {
+   "r_rb": -1.0,
+   "p": 7.06e-18
+  },
+  "Celtic": {
+   "r_rb": -1.0,
+   "p": 7.05e-18
+  },
+  "Buffalo": {
+   "r_rb": -1.0,
+   "p": 7.06e-18
+  },
+  "Nova": {
+   "r_rb": -1.0,
+   "p": 7.07e-18
+  },
+  "Magnet 1": {
+   "r_rb": -1.0,
+   "p": 7.06e-18
+  },
+  "Newton": {
+   "r_rb": -1.0,
+   "p": 7.04e-18
+  },
+  "Halley": {
+   "r_rb": -1.0,
+   "p": 7.04e-18
+  },
+  "Phoenix": {
+   "r_rb": -1.0,
+   "p": 7.05e-18
+  },
+  "Lyapunov": {
+   "r_rb": -1.0,
+   "p": 7.05e-18
+  },
+  "Clifford": {
+   "r_rb": -0.968,
+   "p": 7.55e-17
+  },
+  "De Jong": {
+   "r_rb": -1.0,
+   "p": 7.06e-18
+  },
+  "Tinkerbell": {
+   "r_rb": -1.0,
+   "p": 7.06e-18
+  },
+  "Popcorn": {
+   "r_rb": 0.466,
+   "p": 6.01e-05
+  },
+  "Helecho de Barnsley": {
+   "r_rb": 0.139,
+   "p": 0.232
+  },
+  "Triangulo Sierpinski": {
+   "r_rb": -0.027,
+   "p": 0.82
+  }
+ }
+}

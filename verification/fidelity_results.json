@@ -1,0 +1,108 @@
+{
+ "equivalencia": [
+  {
+   "fractal": "Mandelbrot",
+   "familia": "escape",
+   "max_abs_diff": 0.0,
+   "vivo_igual": true
+  },
+  {
+   "fractal": "Julia",
+   "familia": "escape",
+   "max_abs_diff": 0.0,
+   "vivo_igual": true
+  },
+  {
+   "fractal": "Burning Ship",
+   "familia": "escape",
+   "max_abs_diff": 0.0,
+   "vivo_igual": true
+  },
+  {
+   "fractal": "Tricorn",
+   "familia": "escape",
+   "max_abs_diff": 0.0,
+   "vivo_igual": true
+  },
+  {
+   "fractal": "Celtic",
+   "familia": "escape",
+   "max_abs_diff": 0.0,
+   "vivo_igual": true
+  },
+  {
+   "fractal": "Buffalo",
+   "familia": "escape",
+   "max_abs_diff": 0.0,
+   "vivo_igual": true
+  },
+  {
+   "fractal": "Multibrot",
+   "familia": "escape",
+   "max_abs_diff": 0.0,
+   "vivo_igual": true
+  },
+  {
+   "fractal": "Phoenix",
+   "familia": "escape",
+   "max_abs_diff": 0.0,
+   "vivo_igual": true
+  },
+  {
+   "fractal": "Nova",
+   "familia": "raices",
+   "max_abs_diff": 0.0,
+   "vivo_igual": true
+  },
+  {
+   "fractal": "Magnet 1",
+   "familia": "raices",
+   "max_abs_diff": 0.0,
+   "vivo_igual": true
+  },
+  {
+   "fractal": "Newton",
+   "familia": "raices",
+   "max_abs_diff": 0.0,
+   "vivo_igual": true,
+   "basin_igual": true
+  },
+  {
+   "fractal": "Halley",
+   "familia": "raices",
+   "max_abs_diff": 0.0,
+   "vivo_igual": true,
+   "basin_igual": true
+  }
+ ],
+ "lyapunov": {
+  "lam_max_diff": 1.1921208534891266,
+  "lam_mean_diff": 0.005984888513310262,
+  "norm_max_diff": 0.3684616994844181,
+  "norm_mean_diff": 0.0018840784370905326,
+  "correlacion": 0.9994675746802331
+ },
+ "warm_start": {
+  "Clifford": {
+   "determinista": true,
+   "ocupacion_warm": 0.3614151785714286,
+   "ocupacion_cold": 0.4899263392857143,
+   "correlacion": 0.9603140687920078,
+   "max_diff": 0.776636675020178
+  },
+  "De Jong": {
+   "determinista": true,
+   "ocupacion_warm": 0.40024330357142857,
+   "ocupacion_cold": 0.4004553571428571,
+   "correlacion": 0.9976240940286528,
+   "max_diff": 0.3529667756781387
+  },
+  "Tinkerbell": {
+   "determinista": true,
+   "ocupacion_warm": 0.029078125,
+   "ocupacion_cold": 0.32526785714285716,
+   "correlacion": 0.81105719841182,
+   "max_diff": 0.7820406883214663
+  }
+ }
+}

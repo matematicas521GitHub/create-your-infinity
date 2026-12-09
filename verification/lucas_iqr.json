@@ -1,0 +1,24 @@
+{
+ "math.comb(n,k) & 1": {
+  "parity_s": "1.122e-07",
+  "parity_iqr": "1.332e-09"
+ },
+ "Lucas bitwise (pure Python)": {
+  "parity_s": "1.004e-07",
+  "parity_iqr": "1.086e-09",
+  "triangle_s": "2.785e-02",
+  "triangle_iqr": "1.065e-04"
+ },
+ "Lucas bitwise (NumPy, SIMD)": {
+  "triangle_s": "1.383e-03",
+  "triangle_iqr": "5.049e-05"
+ },
+ "Pascal DP (Python loop)": {
+  "triangle_s": "3.424e-02",
+  "triangle_iqr": "1.391e-04"
+ },
+ "Pascal DP (NumPy vectorized)": {
+  "triangle_s": "3.114e-03",
+  "triangle_iqr": "4.509e-05"
+ }
+}

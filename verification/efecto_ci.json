@@ -1,0 +1,24 @@
+{
+ "rbiserial": {
+  "Buffalo": -1.0,
+  "Burning Ship": -1.0,
+  "Celtic": -1.0,
+  "Clifford": -0.968,
+  "De Jong": -1.0,
+  "Halley": -1.0,
+  "Helecho de Barnsley": 0.1392,
+  "Julia": -1.0,
+  "Lyapunov": -1.0,
+  "Magnet 1": -1.0,
+  "Mandelbrot": -1.0,
+  "Multibrot": -1.0,
+  "Newton": -1.0,
+  "Nova": -1.0,
+  "Phoenix": -1.0,
+  "Popcorn": 0.46599999999999997,
+  "Tinkerbell": -1.0,
+  "Triangulo Sierpinski": -0.026799999999999935,
+  "Tricorn": -1.0
+ },
+ "max_ci_diff_s": 0.0014211966622670255
+}

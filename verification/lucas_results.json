@@ -1,0 +1,78 @@
+{
+ "per_coef": [
+  {
+   "metodo": "recursivo naive",
+   "n": 25,
+   "k": 12,
+   "segundos": 0.5730372480011283
+  },
+  {
+   "metodo": "recursion + memo",
+   "n": 25,
+   "k": 12,
+   "segundos": 2.0299921743571758e-07
+  },
+  {
+   "metodo": "multiplicativo",
+   "n": 25,
+   "k": 12,
+   "segundos": 9.67000232776627e-07
+  },
+  {
+   "metodo": "math.comb (C)",
+   "n": 25,
+   "k": 12,
+   "segundos": 1.610005710972473e-07
+  },
+  {
+   "metodo": "Lucas bitwise",
+   "n": 25,
+   "k": 12,
+   "segundos": 1.8799983081407845e-07
+  }
+ ],
+ "aceleracion_lucas": 3048073.211128742,
+ "triangulos": [
+  {
+   "n": 64,
+   "pascal_dp": 0.00020521099941106513,
+   "lucas_filas_python": 0.0002897359991038684,
+   "numpy_vectorizado": 8.01699934527278e-06
+  },
+  {
+   "n": 256,
+   "pascal_dp": 0.0035537240000849124,
+   "lucas_filas_python": 0.0009376099878863897,
+   "numpy_vectorizado": 7.346999882429373e-05
+  },
+  {
+   "n": 1024,
+   "pascal_dp": 0.07361714199942071,
+   "lucas_filas_python": 0.0027680740331561537,
+   "numpy_vectorizado": 0.001825184999688645
+  }
+ ],
+ "bitmap_escala": [
+  {
+   "n": 1024,
+   "segundos": 0.0013910469988331897,
+   "bits_encendidos": 59051,
+   "memoria_bitmap_MB": 0.131328125,
+   "frac_encendidos": 0.056205591909577635
+  },
+  {
+   "n": 4096,
+   "segundos": 0.041316687000289676,
+   "bits_encendidos": 531443,
+   "memoria_bitmap_MB": 2.098176125,
+   "frac_encendidos": 0.0316610098687497
+  },
+  {
+   "n": 16384,
+   "segundos": 0.5515304470009141,
+   "bits_encendidos": 4782971,
+   "memoria_bitmap_MB": 33.558528125,
+   "frac_encendidos": 0.017815780619848027
+  }
+ ]
+}

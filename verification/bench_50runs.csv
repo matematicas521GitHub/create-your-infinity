@@ -1,0 +1,1901 @@
+run,fractal,kernel,seconds
+1,Mandelbrot,full_plane,0.7539
+1,Mandelbrot,active_set,0.1970
+1,Julia,full_plane,0.5622
+1,Julia,active_set,0.0924
+1,Burning Ship,full_plane,0.6675
+1,Burning Ship,active_set,0.1722
+1,Tricorn,full_plane,0.5050
+1,Tricorn,active_set,0.0925
+1,Multibrot,full_plane,0.6527
+1,Multibrot,active_set,0.2772
+1,Celtic,full_plane,0.7407
+1,Celtic,active_set,0.2130
+1,Buffalo,full_plane,0.7897
+1,Buffalo,active_set,0.5082
+1,Phoenix,full_plane,0.8178
+1,Phoenix,active_set,0.1603
+1,Nova,full_plane,2.2831
+1,Nova,active_set,0.5465
+1,Magnet 1,full_plane,1.9956
+1,Magnet 1,active_set,0.9054
+1,Newton,full_plane,0.6452
+1,Newton,active_set,0.1572
+1,Halley,full_plane,0.3249
+1,Halley,active_set,0.1599
+1,Lyapunov,full_plane,1.3084
+1,Lyapunov,active_set,0.6725
+1,Clifford,full_plane,2.0457
+1,Clifford,active_set,1.7786
+1,De Jong,full_plane,2.3234
+1,De Jong,active_set,2.0433
+1,Tinkerbell,full_plane,0.9666
+1,Tinkerbell,active_set,0.7164
+1,Popcorn,full_plane,0.9969
+1,Popcorn,active_set,1.0183
+1,Helecho de Barnsley,full_plane,0.3814
+1,Helecho de Barnsley,active_set,0.3824
+1,Triangulo Sierpinski,full_plane,0.3112
+1,Triangulo Sierpinski,active_set,0.3118
+2,Mandelbrot,full_plane,0.5279
+2,Mandelbrot,active_set,0.1878
+2,Julia,full_plane,0.5044
+2,Julia,active_set,0.0774
+2,Burning Ship,full_plane,0.6555
+2,Burning Ship,active_set,0.1577
+2,Tricorn,full_plane,0.4614
+2,Tricorn,active_set,0.0808
+2,Multibrot,full_plane,0.6684
+2,Multibrot,active_set,0.3039
+2,Celtic,full_plane,0.7223
+2,Celtic,active_set,0.2191
+2,Buffalo,full_plane,0.7300
+2,Buffalo,active_set,0.3103
+2,Phoenix,full_plane,0.7847
+2,Phoenix,active_set,0.1613
+2,Nova,full_plane,2.2566
+2,Nova,active_set,0.5380
+2,Magnet 1,full_plane,1.9886
+2,Magnet 1,active_set,0.9038
+2,Newton,full_plane,0.6354
+2,Newton,active_set,0.1560
+2,Halley,full_plane,0.3226
+2,Halley,active_set,0.1578
+2,Lyapunov,full_plane,1.2712
+2,Lyapunov,active_set,0.6613
+2,Clifford,full_plane,2.0480
+2,Clifford,active_set,1.7943
+2,De Jong,full_plane,2.6039
+2,De Jong,active_set,2.1192
+2,Tinkerbell,full_plane,1.0747
+2,Tinkerbell,active_set,0.7787
+2,Popcorn,full_plane,0.9854
+2,Popcorn,active_set,1.0202
+2,Helecho de Barnsley,full_plane,0.3952
+2,Helecho de Barnsley,active_set,0.4178
+2,Triangulo Sierpinski,full_plane,0.3168
+2,Triangulo Sierpinski,active_set,0.3160
+3,Mandelbrot,full_plane,0.5425
+3,Mandelbrot,active_set,0.1938
+3,Julia,full_plane,0.5044
+3,Julia,active_set,0.0802
+3,Burning Ship,full_plane,0.6556
+3,Burning Ship,active_set,0.1806
+3,Tricorn,full_plane,0.5208
+3,Tricorn,active_set,0.0908
+3,Multibrot,full_plane,0.6530
+3,Multibrot,active_set,0.3004
+3,Celtic,full_plane,0.8341
+3,Celtic,active_set,0.2268
+3,Buffalo,full_plane,0.8079
+3,Buffalo,active_set,0.3504
+3,Phoenix,full_plane,0.8332
+3,Phoenix,active_set,0.1748
+3,Nova,full_plane,2.3367
+3,Nova,active_set,0.5721
+3,Magnet 1,full_plane,2.1731
+3,Magnet 1,active_set,0.9608
+3,Newton,full_plane,0.6614
+3,Newton,active_set,0.1596
+3,Halley,full_plane,0.3380
+3,Halley,active_set,0.1626
+3,Lyapunov,full_plane,1.4150
+3,Lyapunov,active_set,0.7576
+3,Clifford,full_plane,2.2409
+3,Clifford,active_set,1.8639
+3,De Jong,full_plane,2.4311
+3,De Jong,active_set,2.1408
+3,Tinkerbell,full_plane,1.1002
+3,Tinkerbell,active_set,0.7997
+3,Popcorn,full_plane,1.0716
+3,Popcorn,active_set,1.0258
+3,Helecho de Barnsley,full_plane,0.3982
+3,Helecho de Barnsley,active_set,0.3977
+3,Triangulo Sierpinski,full_plane,0.3238
+3,Triangulo Sierpinski,active_set,0.3233
+4,Mandelbrot,full_plane,0.5616
+4,Mandelbrot,active_set,0.2004
+4,Julia,full_plane,0.5324
+4,Julia,active_set,0.0832
+4,Burning Ship,full_plane,0.7089
+4,Burning Ship,active_set,0.1752
+4,Tricorn,full_plane,0.5117
+4,Tricorn,active_set,0.0894
+4,Multibrot,full_plane,0.6468
+4,Multibrot,active_set,0.2957
+4,Celtic,full_plane,0.7975
+4,Celtic,active_set,0.2204
+4,Buffalo,full_plane,0.8008
+4,Buffalo,active_set,0.3417
+4,Phoenix,full_plane,0.8116
+4,Phoenix,active_set,0.1716
+4,Nova,full_plane,2.2974
+4,Nova,active_set,0.5686
+4,Magnet 1,full_plane,2.0910
+4,Magnet 1,active_set,0.9506
+4,Newton,full_plane,0.6645
+4,Newton,active_set,0.1600
+4,Halley,full_plane,0.3334
+4,Halley,active_set,0.1618
+4,Lyapunov,full_plane,1.4276
+4,Lyapunov,active_set,0.7569
+4,Clifford,full_plane,2.1270
+4,Clifford,active_set,1.8376
+4,De Jong,full_plane,2.4097
+4,De Jong,active_set,2.2860
+4,Tinkerbell,full_plane,1.0691
+4,Tinkerbell,active_set,0.7925
+4,Popcorn,full_plane,1.0022
+4,Popcorn,active_set,1.0018
+4,Helecho de Barnsley,full_plane,0.3921
+4,Helecho de Barnsley,active_set,0.3952
+4,Triangulo Sierpinski,full_plane,0.3215
+4,Triangulo Sierpinski,active_set,0.3206
+5,Mandelbrot,full_plane,0.5587
+5,Mandelbrot,active_set,0.1996
+5,Julia,full_plane,0.5328
+5,Julia,active_set,0.0808
+5,Burning Ship,full_plane,0.7110
+5,Burning Ship,active_set,0.1741
+5,Tricorn,full_plane,0.5098
+5,Tricorn,active_set,0.0901
+5,Multibrot,full_plane,0.6461
+5,Multibrot,active_set,0.2978
+5,Celtic,full_plane,0.8296
+5,Celtic,active_set,0.2231
+5,Buffalo,full_plane,0.8062
+5,Buffalo,active_set,0.3438
+5,Phoenix,full_plane,0.8645
+5,Phoenix,active_set,0.1721
+5,Nova,full_plane,2.2800
+5,Nova,active_set,0.5653
+5,Magnet 1,full_plane,2.0840
+5,Magnet 1,active_set,0.9584
+5,Newton,full_plane,0.6677
+5,Newton,active_set,0.1606
+5,Halley,full_plane,0.3330
+5,Halley,active_set,0.1626
+5,Lyapunov,full_plane,1.3688
+5,Lyapunov,active_set,0.7637
+5,Clifford,full_plane,2.1497
+5,Clifford,active_set,1.8566
+5,De Jong,full_plane,2.4181
+5,De Jong,active_set,2.1216
+5,Tinkerbell,full_plane,1.0787
+5,Tinkerbell,active_set,0.7818
+5,Popcorn,full_plane,0.9969
+5,Popcorn,active_set,1.0093
+5,Helecho de Barnsley,full_plane,0.3858
+5,Helecho de Barnsley,active_set,0.3879
+5,Triangulo Sierpinski,full_plane,0.3191
+5,Triangulo Sierpinski,active_set,0.3195
+6,Mandelbrot,full_plane,0.5515
+6,Mandelbrot,active_set,0.2000
+6,Julia,full_plane,0.5407
+6,Julia,active_set,0.0810
+6,Burning Ship,full_plane,0.7152
+6,Burning Ship,active_set,0.1852
+6,Tricorn,full_plane,0.4974
+6,Tricorn,active_set,0.1012
+6,Multibrot,full_plane,0.6863
+6,Multibrot,active_set,0.2981
+6,Celtic,full_plane,0.8149
+6,Celtic,active_set,0.2242
+6,Buffalo,full_plane,0.7980
+6,Buffalo,active_set,0.3461
+6,Phoenix,full_plane,0.8177
+6,Phoenix,active_set,0.1760
+6,Nova,full_plane,2.3012
+6,Nova,active_set,0.5668
+6,Magnet 1,full_plane,2.0885
+6,Magnet 1,active_set,0.9533
+6,Newton,full_plane,0.6654
+6,Newton,active_set,0.1605
+6,Halley,full_plane,0.3387
+6,Halley,active_set,0.1645
+6,Lyapunov,full_plane,1.4134
+6,Lyapunov,active_set,0.7507
+6,Clifford,full_plane,2.1418
+6,Clifford,active_set,1.8637
+6,De Jong,full_plane,2.4123
+6,De Jong,active_set,2.1510
+6,Tinkerbell,full_plane,1.0877
+6,Tinkerbell,active_set,0.7775
+6,Popcorn,full_plane,1.0045
+6,Popcorn,active_set,1.0316
+6,Helecho de Barnsley,full_plane,0.3851
+6,Helecho de Barnsley,active_set,0.3881
+6,Triangulo Sierpinski,full_plane,0.3218
+6,Triangulo Sierpinski,active_set,0.3228
+7,Mandelbrot,full_plane,0.5606
+7,Mandelbrot,active_set,0.2005
+7,Julia,full_plane,0.5449
+7,Julia,active_set,0.0810
+7,Burning Ship,full_plane,0.7044
+7,Burning Ship,active_set,0.1707
+7,Tricorn,full_plane,0.4912
+7,Tricorn,active_set,0.0874
+7,Multibrot,full_plane,0.6448
+7,Multibrot,active_set,0.2944
+7,Celtic,full_plane,0.8217
+7,Celtic,active_set,0.2218
+7,Buffalo,full_plane,0.7920
+7,Buffalo,active_set,0.3590
+7,Phoenix,full_plane,0.8205
+7,Phoenix,active_set,0.1870
+7,Nova,full_plane,2.2677
+7,Nova,active_set,0.5551
+7,Magnet 1,full_plane,2.0850
+7,Magnet 1,active_set,0.9431
+7,Newton,full_plane,0.6492
+7,Newton,active_set,0.1587
+7,Halley,full_plane,0.3334
+7,Halley,active_set,0.1642
+7,Lyapunov,full_plane,1.3608
+7,Lyapunov,active_set,0.7559
+7,Clifford,full_plane,2.1433
+7,Clifford,active_set,1.8460
+7,De Jong,full_plane,2.6637
+7,De Jong,active_set,2.1336
+7,Tinkerbell,full_plane,1.0935
+7,Tinkerbell,active_set,0.7894
+7,Popcorn,full_plane,0.9980
+7,Popcorn,active_set,1.0053
+7,Helecho de Barnsley,full_plane,0.3885
+7,Helecho de Barnsley,active_set,0.3913
+7,Triangulo Sierpinski,full_plane,0.3232
+7,Triangulo Sierpinski,active_set,0.3203
+8,Mandelbrot,full_plane,0.5551
+8,Mandelbrot,active_set,0.2057
+8,Julia,full_plane,0.5487
+8,Julia,active_set,0.0832
+8,Burning Ship,full_plane,0.7214
+8,Burning Ship,active_set,0.1730
+8,Tricorn,full_plane,0.5099
+8,Tricorn,active_set,0.0895
+8,Multibrot,full_plane,0.6481
+8,Multibrot,active_set,0.2959
+8,Celtic,full_plane,0.8212
+8,Celtic,active_set,0.2249
+8,Buffalo,full_plane,0.8198
+8,Buffalo,active_set,0.3515
+8,Phoenix,full_plane,0.8043
+8,Phoenix,active_set,0.1775
+8,Nova,full_plane,2.2970
+8,Nova,active_set,0.5695
+8,Magnet 1,full_plane,2.0709
+8,Magnet 1,active_set,0.9486
+8,Newton,full_plane,0.6555
+8,Newton,active_set,0.1590
+8,Halley,full_plane,0.3329
+8,Halley,active_set,0.1625
+8,Lyapunov,full_plane,1.4163
+8,Lyapunov,active_set,0.7498
+8,Clifford,full_plane,2.1239
+8,Clifford,active_set,1.8518
+8,De Jong,full_plane,2.4155
+8,De Jong,active_set,2.1226
+8,Tinkerbell,full_plane,1.0864
+8,Tinkerbell,active_set,0.7802
+8,Popcorn,full_plane,0.9925
+8,Popcorn,active_set,0.9949
+8,Helecho de Barnsley,full_plane,0.3833
+8,Helecho de Barnsley,active_set,0.3872
+8,Triangulo Sierpinski,full_plane,0.3179
+8,Triangulo Sierpinski,active_set,0.3185
+9,Mandelbrot,full_plane,0.5515
+9,Mandelbrot,active_set,0.1994
+9,Julia,full_plane,0.5404
+9,Julia,active_set,0.0808
+9,Burning Ship,full_plane,0.7081
+9,Burning Ship,active_set,0.1707
+9,Tricorn,full_plane,0.5013
+9,Tricorn,active_set,0.0898
+9,Multibrot,full_plane,0.6592
+9,Multibrot,active_set,0.3035
+9,Celtic,full_plane,0.8121
+9,Celtic,active_set,0.2339
+9,Buffalo,full_plane,0.7900
+9,Buffalo,active_set,0.3567
+9,Phoenix,full_plane,0.8109
+9,Phoenix,active_set,0.1722
+9,Nova,full_plane,2.2657
+9,Nova,active_set,0.5590
+9,Magnet 1,full_plane,2.0861
+9,Magnet 1,active_set,0.9864
+9,Newton,full_plane,0.6630
+9,Newton,active_set,0.1596
+9,Halley,full_plane,0.3347
+9,Halley,active_set,0.1676
+9,Lyapunov,full_plane,1.4211
+9,Lyapunov,active_set,0.7618
+9,Clifford,full_plane,2.1023
+9,Clifford,active_set,1.8380
+9,De Jong,full_plane,2.4234
+9,De Jong,active_set,2.1482
+9,Tinkerbell,full_plane,1.0826
+9,Tinkerbell,active_set,0.7760
+9,Popcorn,full_plane,0.9890
+9,Popcorn,active_set,0.9991
+9,Helecho de Barnsley,full_plane,0.3867
+9,Helecho de Barnsley,active_set,0.3947
+9,Triangulo Sierpinski,full_plane,0.3311
+9,Triangulo Sierpinski,active_set,0.3249
+10,Mandelbrot,full_plane,0.5578
+10,Mandelbrot,active_set,0.2062
+10,Julia,full_plane,0.5333
+10,Julia,active_set,0.0814
+10,Burning Ship,full_plane,0.7079
+10,Burning Ship,active_set,0.1700
+10,Tricorn,full_plane,0.4961
+10,Tricorn,active_set,0.0888
+10,Multibrot,full_plane,0.6390
+10,Multibrot,active_set,0.2982
+10,Celtic,full_plane,0.8148
+10,Celtic,active_set,0.2240
+10,Buffalo,full_plane,0.8153
+10,Buffalo,active_set,0.3421
+10,Phoenix,full_plane,0.8130
+10,Phoenix,active_set,0.1707
+10,Nova,full_plane,2.2744
+10,Nova,active_set,0.5540
+10,Magnet 1,full_plane,2.0692
+10,Magnet 1,active_set,0.9384
+10,Newton,full_plane,0.6574
+10,Newton,active_set,0.1589
+10,Halley,full_plane,0.3425
+10,Halley,active_set,0.1643
+10,Lyapunov,full_plane,1.4471
+10,Lyapunov,active_set,0.7648
+10,Clifford,full_plane,2.1241
+10,Clifford,active_set,1.8490
+10,De Jong,full_plane,2.4126
+10,De Jong,active_set,2.1958
+10,Tinkerbell,full_plane,1.1540
+10,Tinkerbell,active_set,0.7936
+10,Popcorn,full_plane,0.9920
+10,Popcorn,active_set,1.0033
+10,Helecho de Barnsley,full_plane,0.3939
+10,Helecho de Barnsley,active_set,0.3981
+10,Triangulo Sierpinski,full_plane,0.3260
+10,Triangulo Sierpinski,active_set,0.3612
+11,Mandelbrot,full_plane,0.5660
+11,Mandelbrot,active_set,0.2026
+11,Julia,full_plane,0.5387
+11,Julia,active_set,0.0816
+11,Burning Ship,full_plane,0.7200
+11,Burning Ship,active_set,0.1730
+11,Tricorn,full_plane,0.5156
+11,Tricorn,active_set,0.0889
+11,Multibrot,full_plane,0.6473
+11,Multibrot,active_set,0.3124
+11,Celtic,full_plane,0.8588
+11,Celtic,active_set,0.2257
+11,Buffalo,full_plane,0.8231
+11,Buffalo,active_set,0.3458
+11,Phoenix,full_plane,0.8247
+11,Phoenix,active_set,0.1790
+11,Nova,full_plane,2.2817
+11,Nova,active_set,0.5661
+11,Magnet 1,full_plane,2.1047
+11,Magnet 1,active_set,0.9641
+11,Newton,full_plane,0.6693
+11,Newton,active_set,0.1616
+11,Halley,full_plane,0.3409
+11,Halley,active_set,0.1672
+11,Lyapunov,full_plane,1.3864
+11,Lyapunov,active_set,0.7741
+11,Clifford,full_plane,2.1124
+11,Clifford,active_set,1.8463
+11,De Jong,full_plane,2.4173
+11,De Jong,active_set,2.1375
+11,Tinkerbell,full_plane,1.0964
+11,Tinkerbell,active_set,0.7901
+11,Popcorn,full_plane,0.9836
+11,Popcorn,active_set,0.9975
+11,Helecho de Barnsley,full_plane,0.3862
+11,Helecho de Barnsley,active_set,0.3880
+11,Triangulo Sierpinski,full_plane,0.3192
+11,Triangulo Sierpinski,active_set,0.3195
+12,Mandelbrot,full_plane,0.5521
+12,Mandelbrot,active_set,0.2024
+12,Julia,full_plane,0.5581
+12,Julia,active_set,0.0830
+12,Burning Ship,full_plane,0.7179
+12,Burning Ship,active_set,0.1739
+12,Tricorn,full_plane,0.5007
+12,Tricorn,active_set,0.0903
+12,Multibrot,full_plane,0.6638
+12,Multibrot,active_set,0.3003
+12,Celtic,full_plane,0.9053
+12,Celtic,active_set,0.3091
+12,Buffalo,full_plane,1.0343
+12,Buffalo,active_set,0.3584
+12,Phoenix,full_plane,0.8153
+12,Phoenix,active_set,0.1747
+12,Nova,full_plane,2.2948
+12,Nova,active_set,0.5675
+12,Magnet 1,full_plane,2.1110
+12,Magnet 1,active_set,0.9504
+12,Newton,full_plane,0.6748
+12,Newton,active_set,0.1597
+12,Halley,full_plane,0.3383
+12,Halley,active_set,0.1687
+12,Lyapunov,full_plane,1.4421
+12,Lyapunov,active_set,0.7498
+12,Clifford,full_plane,2.2564
+12,Clifford,active_set,1.8327
+12,De Jong,full_plane,2.4051
+12,De Jong,active_set,2.1602
+12,Tinkerbell,full_plane,1.0820
+12,Tinkerbell,active_set,0.7733
+12,Popcorn,full_plane,1.0032
+12,Popcorn,active_set,1.0574
+12,Helecho de Barnsley,full_plane,0.3970
+12,Helecho de Barnsley,active_set,0.3954
+12,Triangulo Sierpinski,full_plane,0.3246
+12,Triangulo Sierpinski,active_set,0.3238
+13,Mandelbrot,full_plane,0.6013
+13,Mandelbrot,active_set,0.3068
+13,Julia,full_plane,0.5476
+13,Julia,active_set,0.0817
+13,Burning Ship,full_plane,0.7167
+13,Burning Ship,active_set,0.1737
+13,Tricorn,full_plane,0.5093
+13,Tricorn,active_set,0.1018
+13,Multibrot,full_plane,0.6461
+13,Multibrot,active_set,0.3326
+13,Celtic,full_plane,0.8660
+13,Celtic,active_set,0.2312
+13,Buffalo,full_plane,0.8233
+13,Buffalo,active_set,0.3490
+13,Phoenix,full_plane,0.9941
+13,Phoenix,active_set,0.1755
+13,Nova,full_plane,2.2682
+13,Nova,active_set,0.5587
+13,Magnet 1,full_plane,2.0524
+13,Magnet 1,active_set,0.9476
+13,Newton,full_plane,0.6677
+13,Newton,active_set,0.1624
+13,Halley,full_plane,0.3372
+13,Halley,active_set,0.1714
+13,Lyapunov,full_plane,1.3610
+13,Lyapunov,active_set,0.7253
+13,Clifford,full_plane,2.0779
+13,Clifford,active_set,1.8200
+13,De Jong,full_plane,2.4893
+13,De Jong,active_set,2.1408
+13,Tinkerbell,full_plane,1.0788
+13,Tinkerbell,active_set,0.7746
+13,Popcorn,full_plane,0.9965
+13,Popcorn,active_set,1.0125
+13,Helecho de Barnsley,full_plane,0.4160
+13,Helecho de Barnsley,active_set,0.4071
+13,Triangulo Sierpinski,full_plane,0.3331
+13,Triangulo Sierpinski,active_set,0.3379
+14,Mandelbrot,full_plane,0.5791
+14,Mandelbrot,active_set,0.2048
+14,Julia,full_plane,0.5570
+14,Julia,active_set,0.0820
+14,Burning Ship,full_plane,0.6969
+14,Burning Ship,active_set,0.1751
+14,Tricorn,full_plane,0.5151
+14,Tricorn,active_set,0.0908
+14,Multibrot,full_plane,0.6584
+14,Multibrot,active_set,0.2981
+14,Celtic,full_plane,0.7792
+14,Celtic,active_set,0.2238
+14,Buffalo,full_plane,0.7943
+14,Buffalo,active_set,0.3418
+14,Phoenix,full_plane,0.8129
+14,Phoenix,active_set,0.2187
+14,Nova,full_plane,2.7690
+14,Nova,active_set,0.7528
+14,Magnet 1,full_plane,1.9923
+14,Magnet 1,active_set,0.9269
+14,Newton,full_plane,0.6983
+14,Newton,active_set,0.1718
+14,Halley,full_plane,0.3556
+14,Halley,active_set,0.1854
+14,Lyapunov,full_plane,1.4696
+14,Lyapunov,active_set,0.8709
+14,Clifford,full_plane,2.0923
+14,Clifford,active_set,1.7915
+14,De Jong,full_plane,2.4717
+14,De Jong,active_set,2.0741
+14,Tinkerbell,full_plane,1.0842
+14,Tinkerbell,active_set,0.8672
+14,Popcorn,full_plane,1.0620
+14,Popcorn,active_set,1.0587
+14,Helecho de Barnsley,full_plane,0.4144
+14,Helecho de Barnsley,active_set,0.4174
+14,Triangulo Sierpinski,full_plane,0.3387
+14,Triangulo Sierpinski,active_set,0.3378
+15,Mandelbrot,full_plane,0.5872
+15,Mandelbrot,active_set,0.2081
+15,Julia,full_plane,0.5428
+15,Julia,active_set,0.0878
+15,Burning Ship,full_plane,0.6977
+15,Burning Ship,active_set,0.1736
+15,Tricorn,full_plane,0.5498
+15,Tricorn,active_set,0.0892
+15,Multibrot,full_plane,0.7433
+15,Multibrot,active_set,0.3638
+15,Celtic,full_plane,0.7717
+15,Celtic,active_set,0.2183
+15,Buffalo,full_plane,0.7807
+15,Buffalo,active_set,0.2942
+15,Phoenix,full_plane,0.8318
+15,Phoenix,active_set,0.1679
+15,Nova,full_plane,2.3313
+15,Nova,active_set,0.5682
+15,Magnet 1,full_plane,2.1514
+15,Magnet 1,active_set,0.9278
+15,Newton,full_plane,0.6762
+15,Newton,active_set,0.1620
+15,Halley,full_plane,0.3419
+15,Halley,active_set,0.1665
+15,Lyapunov,full_plane,1.3030
+15,Lyapunov,active_set,0.7339
+15,Clifford,full_plane,2.0714
+15,Clifford,active_set,1.7849
+15,De Jong,full_plane,2.5264
+15,De Jong,active_set,2.0447
+15,Tinkerbell,full_plane,1.0049
+15,Tinkerbell,active_set,0.6908
+15,Popcorn,full_plane,1.0112
+15,Popcorn,active_set,1.2673
+15,Helecho de Barnsley,full_plane,0.4010
+15,Helecho de Barnsley,active_set,0.4001
+15,Triangulo Sierpinski,full_plane,0.3229
+15,Triangulo Sierpinski,active_set,0.3310
+16,Mandelbrot,full_plane,0.5699
+16,Mandelbrot,active_set,0.2029
+16,Julia,full_plane,0.5455
+16,Julia,active_set,0.0840
+16,Burning Ship,full_plane,0.6813
+16,Burning Ship,active_set,0.1789
+16,Tricorn,full_plane,0.4878
+16,Tricorn,active_set,0.0899
+16,Multibrot,full_plane,0.6498
+16,Multibrot,active_set,0.2680
+16,Celtic,full_plane,0.7558
+16,Celtic,active_set,0.2170
+16,Buffalo,full_plane,0.7963
+16,Buffalo,active_set,0.2956
+16,Phoenix,full_plane,0.9086
+16,Phoenix,active_set,0.1694
+16,Nova,full_plane,2.3293
+16,Nova,active_set,0.5748
+16,Magnet 1,full_plane,2.1355
+16,Magnet 1,active_set,0.9260
+16,Newton,full_plane,0.6930
+16,Newton,active_set,0.1626
+16,Halley,full_plane,0.3453
+16,Halley,active_set,0.1686
+16,Lyapunov,full_plane,1.2997
+16,Lyapunov,active_set,0.7327
+16,Clifford,full_plane,2.2560
+16,Clifford,active_set,2.1439
+16,De Jong,full_plane,2.4392
+16,De Jong,active_set,2.0368
+16,Tinkerbell,full_plane,1.0108
+16,Tinkerbell,active_set,0.6897
+16,Popcorn,full_plane,1.0150
+16,Popcorn,active_set,1.0325
+16,Helecho de Barnsley,full_plane,0.3957
+16,Helecho de Barnsley,active_set,0.3992
+16,Triangulo Sierpinski,full_plane,0.3541
+16,Triangulo Sierpinski,active_set,0.3824
+17,Mandelbrot,full_plane,0.5522
+17,Mandelbrot,active_set,0.2023
+17,Julia,full_plane,0.5499
+17,Julia,active_set,0.0832
+17,Burning Ship,full_plane,0.7122
+17,Burning Ship,active_set,0.1783
+17,Tricorn,full_plane,0.5116
+17,Tricorn,active_set,0.0919
+17,Multibrot,full_plane,0.6660
+17,Multibrot,active_set,0.2712
+17,Celtic,full_plane,0.7744
+17,Celtic,active_set,0.2226
+17,Buffalo,full_plane,0.7935
+17,Buffalo,active_set,0.2937
+17,Phoenix,full_plane,0.8528
+17,Phoenix,active_set,0.1738
+17,Nova,full_plane,2.4675
+17,Nova,active_set,0.5795
+17,Magnet 1,full_plane,2.2428
+17,Magnet 1,active_set,0.9038
+17,Newton,full_plane,0.6833
+17,Newton,active_set,0.1634
+17,Halley,full_plane,0.3470
+17,Halley,active_set,0.1693
+17,Lyapunov,full_plane,1.3723
+17,Lyapunov,active_set,0.7231
+17,Clifford,full_plane,2.0711
+17,Clifford,active_set,1.7686
+17,De Jong,full_plane,2.4267
+17,De Jong,active_set,2.1819
+17,Tinkerbell,full_plane,1.0181
+17,Tinkerbell,active_set,0.6899
+17,Popcorn,full_plane,1.0228
+17,Popcorn,active_set,1.0525
+17,Helecho de Barnsley,full_plane,0.3964
+17,Helecho de Barnsley,active_set,0.3998
+17,Triangulo Sierpinski,full_plane,0.3372
+17,Triangulo Sierpinski,active_set,0.3262
+18,Mandelbrot,full_plane,0.5825
+18,Mandelbrot,active_set,0.2076
+18,Julia,full_plane,0.5478
+18,Julia,active_set,0.0979
+18,Burning Ship,full_plane,0.7034
+18,Burning Ship,active_set,0.1935
+18,Tricorn,full_plane,0.5131
+18,Tricorn,active_set,0.0900
+18,Multibrot,full_plane,0.7490
+18,Multibrot,active_set,0.3838
+18,Celtic,full_plane,0.7790
+18,Celtic,active_set,0.2245
+18,Buffalo,full_plane,0.7954
+18,Buffalo,active_set,0.2988
+18,Phoenix,full_plane,1.0264
+18,Phoenix,active_set,0.1744
+18,Nova,full_plane,2.3511
+18,Nova,active_set,0.5908
+18,Magnet 1,full_plane,2.1907
+18,Magnet 1,active_set,0.9212
+18,Newton,full_plane,0.6995
+18,Newton,active_set,0.1640
+18,Halley,full_plane,0.3493
+18,Halley,active_set,0.1720
+18,Lyapunov,full_plane,1.3722
+18,Lyapunov,active_set,0.7235
+18,Clifford,full_plane,2.0780
+18,Clifford,active_set,1.7967
+18,De Jong,full_plane,2.4296
+18,De Jong,active_set,2.0373
+18,Tinkerbell,full_plane,1.0158
+18,Tinkerbell,active_set,0.6936
+18,Popcorn,full_plane,0.9966
+18,Popcorn,active_set,1.0248
+18,Helecho de Barnsley,full_plane,0.3929
+18,Helecho de Barnsley,active_set,0.4145
+18,Triangulo Sierpinski,full_plane,0.3243
+18,Triangulo Sierpinski,active_set,0.3339
+19,Mandelbrot,full_plane,0.5793
+19,Mandelbrot,active_set,0.2041
+19,Julia,full_plane,0.5546
+19,Julia,active_set,0.0844
+19,Burning Ship,full_plane,0.6946
+19,Burning Ship,active_set,0.1701
+19,Tricorn,full_plane,0.4928
+19,Tricorn,active_set,0.0904
+19,Multibrot,full_plane,0.6257
+19,Multibrot,active_set,0.2684
+19,Celtic,full_plane,0.7278
+19,Celtic,active_set,0.2198
+19,Buffalo,full_plane,0.7804
+19,Buffalo,active_set,0.2942
+19,Phoenix,full_plane,0.8393
+19,Phoenix,active_set,0.1718
+19,Nova,full_plane,2.3139
+19,Nova,active_set,0.5738
+19,Magnet 1,full_plane,2.1460
+19,Magnet 1,active_set,0.9223
+19,Newton,full_plane,0.6900
+19,Newton,active_set,0.1627
+19,Halley,full_plane,0.3434
+19,Halley,active_set,0.1690
+19,Lyapunov,full_plane,1.3670
+19,Lyapunov,active_set,0.7245
+19,Clifford,full_plane,2.0684
+19,Clifford,active_set,1.7713
+19,De Jong,full_plane,2.5646
+19,De Jong,active_set,2.0495
+19,Tinkerbell,full_plane,1.0179
+19,Tinkerbell,active_set,0.7049
+19,Popcorn,full_plane,1.0088
+19,Popcorn,active_set,1.0194
+19,Helecho de Barnsley,full_plane,0.3871
+19,Helecho de Barnsley,active_set,0.4130
+19,Triangulo Sierpinski,full_plane,0.3456
+19,Triangulo Sierpinski,active_set,0.3363
+20,Mandelbrot,full_plane,0.5749
+20,Mandelbrot,active_set,0.2085
+20,Julia,full_plane,0.5568
+20,Julia,active_set,0.0836
+20,Burning Ship,full_plane,0.7005
+20,Burning Ship,active_set,0.1700
+20,Tricorn,full_plane,0.5131
+20,Tricorn,active_set,0.0919
+20,Multibrot,full_plane,0.6352
+20,Multibrot,active_set,0.2715
+20,Celtic,full_plane,0.7688
+20,Celtic,active_set,0.2190
+20,Buffalo,full_plane,0.7962
+20,Buffalo,active_set,0.2936
+20,Phoenix,full_plane,0.8430
+20,Phoenix,active_set,0.1731
+20,Nova,full_plane,2.3445
+20,Nova,active_set,0.5915
+20,Magnet 1,full_plane,2.2072
+20,Magnet 1,active_set,0.9229
+20,Newton,full_plane,0.6804
+20,Newton,active_set,0.1642
+20,Halley,full_plane,0.3518
+20,Halley,active_set,0.1726
+20,Lyapunov,full_plane,1.2743
+20,Lyapunov,active_set,0.7313
+20,Clifford,full_plane,2.0744
+20,Clifford,active_set,1.7683
+20,De Jong,full_plane,2.4173
+20,De Jong,active_set,2.0289
+20,Tinkerbell,full_plane,1.0072
+20,Tinkerbell,active_set,0.6926
+20,Popcorn,full_plane,1.0051
+20,Popcorn,active_set,1.0272
+20,Helecho de Barnsley,full_plane,0.3946
+20,Helecho de Barnsley,active_set,0.3975
+20,Triangulo Sierpinski,full_plane,0.3221
+20,Triangulo Sierpinski,active_set,0.3354
+21,Mandelbrot,full_plane,0.5594
+21,Mandelbrot,active_set,0.2039
+21,Julia,full_plane,0.5510
+21,Julia,active_set,0.0841
+21,Burning Ship,full_plane,0.7188
+21,Burning Ship,active_set,0.1710
+21,Tricorn,full_plane,0.4932
+21,Tricorn,active_set,0.0913
+21,Multibrot,full_plane,0.6359
+21,Multibrot,active_set,0.2724
+21,Celtic,full_plane,0.7553
+21,Celtic,active_set,0.2193
+21,Buffalo,full_plane,0.7999
+21,Buffalo,active_set,0.2949
+21,Phoenix,full_plane,0.8445
+21,Phoenix,active_set,0.1701
+21,Nova,full_plane,2.3935
+21,Nova,active_set,0.5886
+21,Magnet 1,full_plane,2.1978
+21,Magnet 1,active_set,0.9257
+21,Newton,full_plane,0.6909
+21,Newton,active_set,0.1653
+21,Halley,full_plane,0.3542
+21,Halley,active_set,0.1734
+21,Lyapunov,full_plane,1.3398
+21,Lyapunov,active_set,0.7271
+21,Clifford,full_plane,2.0723
+21,Clifford,active_set,1.7787
+21,De Jong,full_plane,2.4252
+21,De Jong,active_set,2.0354
+21,Tinkerbell,full_plane,1.0131
+21,Tinkerbell,active_set,0.7110
+21,Popcorn,full_plane,1.0389
+21,Popcorn,active_set,1.0487
+21,Helecho de Barnsley,full_plane,0.4072
+21,Helecho de Barnsley,active_set,0.4104
+21,Triangulo Sierpinski,full_plane,0.3384
+21,Triangulo Sierpinski,active_set,0.3299
+22,Mandelbrot,full_plane,0.5974
+22,Mandelbrot,active_set,0.2059
+22,Julia,full_plane,0.5407
+22,Julia,active_set,0.0840
+22,Burning Ship,full_plane,0.7601
+22,Burning Ship,active_set,0.1930
+22,Tricorn,full_plane,0.5107
+22,Tricorn,active_set,0.0910
+22,Multibrot,full_plane,0.6428
+22,Multibrot,active_set,0.2713
+22,Celtic,full_plane,0.7829
+22,Celtic,active_set,0.2232
+22,Buffalo,full_plane,0.8360
+22,Buffalo,active_set,0.2956
+22,Phoenix,full_plane,0.8581
+22,Phoenix,active_set,0.1736
+22,Nova,full_plane,2.4214
+22,Nova,active_set,0.5824
+22,Magnet 1,full_plane,2.1939
+22,Magnet 1,active_set,0.9368
+22,Newton,full_plane,0.6890
+22,Newton,active_set,0.1656
+22,Halley,full_plane,0.3532
+22,Halley,active_set,0.1753
+22,Lyapunov,full_plane,1.3800
+22,Lyapunov,active_set,0.7301
+22,Clifford,full_plane,2.0826
+22,Clifford,active_set,1.7743
+22,De Jong,full_plane,2.4217
+22,De Jong,active_set,2.0343
+22,Tinkerbell,full_plane,1.0124
+22,Tinkerbell,active_set,0.6908
+22,Popcorn,full_plane,1.0043
+22,Popcorn,active_set,1.0319
+22,Helecho de Barnsley,full_plane,0.3941
+22,Helecho de Barnsley,active_set,0.3990
+22,Triangulo Sierpinski,full_plane,0.3243
+22,Triangulo Sierpinski,active_set,0.3299
+23,Mandelbrot,full_plane,0.6188
+23,Mandelbrot,active_set,0.2124
+23,Julia,full_plane,0.5548
+23,Julia,active_set,0.0834
+23,Burning Ship,full_plane,0.7893
+23,Burning Ship,active_set,0.1919
+23,Tricorn,full_plane,0.5588
+23,Tricorn,active_set,0.1045
+23,Multibrot,full_plane,0.7430
+23,Multibrot,active_set,0.2884
+23,Celtic,full_plane,0.7732
+23,Celtic,active_set,0.2182
+23,Buffalo,full_plane,0.8075
+23,Buffalo,active_set,0.2939
+23,Phoenix,full_plane,0.8457
+23,Phoenix,active_set,0.1748
+23,Nova,full_plane,2.3819
+23,Nova,active_set,0.5883
+23,Magnet 1,full_plane,2.1824
+23,Magnet 1,active_set,0.9109
+23,Newton,full_plane,0.6978
+23,Newton,active_set,0.1646
+23,Halley,full_plane,0.3571
+23,Halley,active_set,0.1735
+23,Lyapunov,full_plane,1.4028
+23,Lyapunov,active_set,0.7231
+23,Clifford,full_plane,2.0701
+23,Clifford,active_set,1.7937
+23,De Jong,full_plane,2.6420
+23,De Jong,active_set,2.0356
+23,Tinkerbell,full_plane,1.0318
+23,Tinkerbell,active_set,0.6942
+23,Popcorn,full_plane,1.0161
+23,Popcorn,active_set,1.0521
+23,Helecho de Barnsley,full_plane,0.4132
+23,Helecho de Barnsley,active_set,0.4160
+23,Triangulo Sierpinski,full_plane,0.3450
+23,Triangulo Sierpinski,active_set,0.3353
+24,Mandelbrot,full_plane,0.5878
+24,Mandelbrot,active_set,0.2040
+24,Julia,full_plane,0.5625
+24,Julia,active_set,0.0879
+24,Burning Ship,full_plane,0.7066
+24,Burning Ship,active_set,0.1722
+24,Tricorn,full_plane,0.5067
+24,Tricorn,active_set,0.0913
+24,Multibrot,full_plane,0.6490
+24,Multibrot,active_set,0.2716
+24,Celtic,full_plane,0.7660
+24,Celtic,active_set,0.2206
+24,Buffalo,full_plane,0.7951
+24,Buffalo,active_set,0.2972
+24,Phoenix,full_plane,0.8739
+24,Phoenix,active_set,0.1747
+24,Nova,full_plane,2.4162
+24,Nova,active_set,0.5877
+24,Magnet 1,full_plane,2.2261
+24,Magnet 1,active_set,0.9194
+24,Newton,full_plane,0.6895
+24,Newton,active_set,0.1706
+24,Halley,full_plane,0.3618
+24,Halley,active_set,0.1744
+24,Lyapunov,full_plane,1.3101
+24,Lyapunov,active_set,0.7313
+24,Clifford,full_plane,2.0781
+24,Clifford,active_set,1.7889
+24,De Jong,full_plane,2.4214
+24,De Jong,active_set,2.0518
+24,Tinkerbell,full_plane,1.0264
+24,Tinkerbell,active_set,0.7037
+24,Popcorn,full_plane,1.0252
+24,Popcorn,active_set,1.0548
+24,Helecho de Barnsley,full_plane,0.4156
+24,Helecho de Barnsley,active_set,0.4084
+24,Triangulo Sierpinski,full_plane,0.3468
+24,Triangulo Sierpinski,active_set,0.3283
+25,Mandelbrot,full_plane,0.5844
+25,Mandelbrot,active_set,0.2137
+25,Julia,full_plane,0.5446
+25,Julia,active_set,0.0859
+25,Burning Ship,full_plane,0.7026
+25,Burning Ship,active_set,0.1731
+25,Tricorn,full_plane,0.5182
+25,Tricorn,active_set,0.0921
+25,Multibrot,full_plane,0.6650
+25,Multibrot,active_set,0.2728
+25,Celtic,full_plane,0.8053
+25,Celtic,active_set,0.2218
+25,Buffalo,full_plane,0.8251
+25,Buffalo,active_set,0.2974
+25,Phoenix,full_plane,0.8476
+25,Phoenix,active_set,0.1725
+25,Nova,full_plane,2.4371
+25,Nova,active_set,0.5854
+25,Magnet 1,full_plane,2.1922
+25,Magnet 1,active_set,0.9289
+25,Newton,full_plane,0.6987
+25,Newton,active_set,0.1690
+25,Halley,full_plane,0.3546
+25,Halley,active_set,0.1727
+25,Lyapunov,full_plane,1.3271
+25,Lyapunov,active_set,0.7374
+25,Clifford,full_plane,2.0827
+25,Clifford,active_set,1.7959
+25,De Jong,full_plane,2.4168
+25,De Jong,active_set,2.0415
+25,Tinkerbell,full_plane,1.0198
+25,Tinkerbell,active_set,0.7141
+25,Popcorn,full_plane,1.0209
+25,Popcorn,active_set,1.0305
+25,Helecho de Barnsley,full_plane,0.4022
+25,Helecho de Barnsley,active_set,0.3940
+25,Triangulo Sierpinski,full_plane,0.3205
+25,Triangulo Sierpinski,active_set,0.3358
+26,Mandelbrot,full_plane,0.5651
+26,Mandelbrot,active_set,0.2158
+26,Julia,full_plane,0.5517
+26,Julia,active_set,0.0841
+26,Burning Ship,full_plane,0.7156
+26,Burning Ship,active_set,0.1732
+26,Tricorn,full_plane,0.5056
+26,Tricorn,active_set,0.0925
+26,Multibrot,full_plane,0.6571
+26,Multibrot,active_set,0.2707
+26,Celtic,full_plane,0.7968
+26,Celtic,active_set,0.2205
+26,Buffalo,full_plane,0.7888
+26,Buffalo,active_set,0.2975
+26,Phoenix,full_plane,0.8623
+26,Phoenix,active_set,0.1732
+26,Nova,full_plane,2.4157
+26,Nova,active_set,0.5983
+26,Magnet 1,full_plane,2.2237
+26,Magnet 1,active_set,1.0928
+26,Newton,full_plane,0.7135
+26,Newton,active_set,0.1656
+26,Halley,full_plane,0.3552
+26,Halley,active_set,0.1720
+26,Lyapunov,full_plane,1.3934
+26,Lyapunov,active_set,0.7409
+26,Clifford,full_plane,2.1166
+26,Clifford,active_set,1.8081
+26,De Jong,full_plane,2.3885
+26,De Jong,active_set,2.0483
+26,Tinkerbell,full_plane,1.0240
+26,Tinkerbell,active_set,0.7024
+26,Popcorn,full_plane,1.0138
+26,Popcorn,active_set,1.0740
+26,Helecho de Barnsley,full_plane,0.4079
+26,Helecho de Barnsley,active_set,0.4163
+26,Triangulo Sierpinski,full_plane,0.3296
+26,Triangulo Sierpinski,active_set,0.3283
+27,Mandelbrot,full_plane,0.5940
+27,Mandelbrot,active_set,0.2064
+27,Julia,full_plane,0.5519
+27,Julia,active_set,0.0854
+27,Burning Ship,full_plane,0.7159
+27,Burning Ship,active_set,0.1720
+27,Tricorn,full_plane,0.5133
+27,Tricorn,active_set,0.0926
+27,Multibrot,full_plane,0.6533
+27,Multibrot,active_set,0.3050
+27,Celtic,full_plane,0.7868
+27,Celtic,active_set,0.2216
+27,Buffalo,full_plane,0.8508
+27,Buffalo,active_set,0.3010
+27,Phoenix,full_plane,0.8634
+27,Phoenix,active_set,0.1738
+27,Nova,full_plane,2.4038
+27,Nova,active_set,0.5956
+27,Magnet 1,full_plane,2.1808
+27,Magnet 1,active_set,0.9357
+27,Newton,full_plane,0.7094
+27,Newton,active_set,0.1660
+27,Halley,full_plane,0.3578
+27,Halley,active_set,0.1734
+27,Lyapunov,full_plane,1.3337
+27,Lyapunov,active_set,0.7381
+27,Clifford,full_plane,2.1089
+27,Clifford,active_set,1.7807
+27,De Jong,full_plane,2.4014
+27,De Jong,active_set,2.0586
+27,Tinkerbell,full_plane,1.0419
+27,Tinkerbell,active_set,0.7108
+27,Popcorn,full_plane,1.0409
+27,Popcorn,active_set,1.0694
+27,Helecho de Barnsley,full_plane,0.4078
+27,Helecho de Barnsley,active_set,0.4234
+27,Triangulo Sierpinski,full_plane,0.3323
+27,Triangulo Sierpinski,active_set,0.3305
+28,Mandelbrot,full_plane,0.5742
+28,Mandelbrot,active_set,0.2053
+28,Julia,full_plane,0.5321
+28,Julia,active_set,0.0833
+28,Burning Ship,full_plane,0.6960
+28,Burning Ship,active_set,0.1729
+28,Tricorn,full_plane,0.5128
+28,Tricorn,active_set,0.0920
+28,Multibrot,full_plane,0.6635
+28,Multibrot,active_set,0.2740
+28,Celtic,full_plane,0.7997
+28,Celtic,active_set,0.2223
+28,Buffalo,full_plane,0.8066
+28,Buffalo,active_set,0.3003
+28,Phoenix,full_plane,0.8641
+28,Phoenix,active_set,0.1790
+28,Nova,full_plane,2.4710
+28,Nova,active_set,0.5999
+28,Magnet 1,full_plane,2.1918
+28,Magnet 1,active_set,0.9910
+28,Newton,full_plane,0.6865
+28,Newton,active_set,0.1658
+28,Halley,full_plane,0.3558
+28,Halley,active_set,0.1719
+28,Lyapunov,full_plane,1.2796
+28,Lyapunov,active_set,0.7365
+28,Clifford,full_plane,2.1120
+28,Clifford,active_set,1.7868
+28,De Jong,full_plane,2.4025
+28,De Jong,active_set,2.0480
+28,Tinkerbell,full_plane,1.0293
+28,Tinkerbell,active_set,0.7082
+28,Popcorn,full_plane,1.0218
+28,Popcorn,active_set,1.0560
+28,Helecho de Barnsley,full_plane,0.4020
+28,Helecho de Barnsley,active_set,0.4131
+28,Triangulo Sierpinski,full_plane,0.3263
+28,Triangulo Sierpinski,active_set,0.3243
+29,Mandelbrot,full_plane,0.5690
+29,Mandelbrot,active_set,0.2054
+29,Julia,full_plane,0.5390
+29,Julia,active_set,0.0854
+29,Burning Ship,full_plane,0.7243
+29,Burning Ship,active_set,0.1729
+29,Tricorn,full_plane,0.5129
+29,Tricorn,active_set,0.0940
+29,Multibrot,full_plane,0.6722
+29,Multibrot,active_set,0.2750
+29,Celtic,full_plane,0.8112
+29,Celtic,active_set,0.2257
+29,Buffalo,full_plane,0.8072
+29,Buffalo,active_set,0.3001
+29,Phoenix,full_plane,0.8656
+29,Phoenix,active_set,0.1763
+29,Nova,full_plane,2.4420
+29,Nova,active_set,0.5864
+29,Magnet 1,full_plane,2.2156
+29,Magnet 1,active_set,0.9346
+29,Newton,full_plane,0.6872
+29,Newton,active_set,0.1656
+29,Halley,full_plane,0.3533
+29,Halley,active_set,0.1692
+29,Lyapunov,full_plane,1.3328
+29,Lyapunov,active_set,0.7407
+29,Clifford,full_plane,2.1380
+29,Clifford,active_set,1.7918
+29,De Jong,full_plane,2.4118
+29,De Jong,active_set,2.0785
+29,Tinkerbell,full_plane,1.2125
+29,Tinkerbell,active_set,0.7408
+29,Popcorn,full_plane,1.0512
+29,Popcorn,active_set,1.0519
+29,Helecho de Barnsley,full_plane,0.4080
+29,Helecho de Barnsley,active_set,0.3996
+29,Triangulo Sierpinski,full_plane,0.3229
+29,Triangulo Sierpinski,active_set,0.3218
+30,Mandelbrot,full_plane,0.5699
+30,Mandelbrot,active_set,0.2050
+30,Julia,full_plane,0.5467
+30,Julia,active_set,0.0845
+30,Burning Ship,full_plane,0.7088
+30,Burning Ship,active_set,0.1730
+30,Tricorn,full_plane,0.5221
+30,Tricorn,active_set,0.0910
+30,Multibrot,full_plane,0.6980
+30,Multibrot,active_set,0.2805
+30,Celtic,full_plane,0.7839
+30,Celtic,active_set,0.2239
+30,Buffalo,full_plane,0.8025
+30,Buffalo,active_set,0.3027
+30,Phoenix,full_plane,0.8752
+30,Phoenix,active_set,0.1796
+30,Nova,full_plane,2.4767
+30,Nova,active_set,0.5860
+30,Magnet 1,full_plane,2.2172
+30,Magnet 1,active_set,0.9397
+30,Newton,full_plane,0.6947
+30,Newton,active_set,0.1675
+30,Halley,full_plane,0.3607
+30,Halley,active_set,0.1728
+30,Lyapunov,full_plane,1.3316
+30,Lyapunov,active_set,0.7441
+30,Clifford,full_plane,2.1560
+30,Clifford,active_set,1.8279
+30,De Jong,full_plane,2.4051
+30,De Jong,active_set,2.0431
+30,Tinkerbell,full_plane,1.0256
+30,Tinkerbell,active_set,0.7238
+30,Popcorn,full_plane,1.0470
+30,Popcorn,active_set,1.0591
+30,Helecho de Barnsley,full_plane,0.4048
+30,Helecho de Barnsley,active_set,0.4059
+30,Triangulo Sierpinski,full_plane,0.3279
+30,Triangulo Sierpinski,active_set,0.3297
+31,Mandelbrot,full_plane,0.5812
+31,Mandelbrot,active_set,0.2056
+31,Julia,full_plane,0.5407
+31,Julia,active_set,0.0834
+31,Burning Ship,full_plane,0.7017
+31,Burning Ship,active_set,0.1716
+31,Tricorn,full_plane,0.5201
+31,Tricorn,active_set,0.0929
+31,Multibrot,full_plane,0.6669
+31,Multibrot,active_set,0.2736
+31,Celtic,full_plane,0.8059
+31,Celtic,active_set,0.2222
+31,Buffalo,full_plane,0.8247
+31,Buffalo,active_set,0.3100
+31,Phoenix,full_plane,0.8684
+31,Phoenix,active_set,0.2001
+31,Nova,full_plane,2.4460
+31,Nova,active_set,0.5819
+31,Magnet 1,full_plane,2.1779
+31,Magnet 1,active_set,0.9332
+31,Newton,full_plane,0.6974
+31,Newton,active_set,0.1657
+31,Halley,full_plane,0.3553
+31,Halley,active_set,0.1717
+31,Lyapunov,full_plane,1.3236
+31,Lyapunov,active_set,0.7489
+31,Clifford,full_plane,2.1086
+31,Clifford,active_set,1.7690
+31,De Jong,full_plane,2.4092
+31,De Jong,active_set,2.0548
+31,Tinkerbell,full_plane,1.0198
+31,Tinkerbell,active_set,0.7194
+31,Popcorn,full_plane,1.0279
+31,Popcorn,active_set,1.0451
+31,Helecho de Barnsley,full_plane,0.3885
+31,Helecho de Barnsley,active_set,0.3919
+31,Triangulo Sierpinski,full_plane,0.3210
+31,Triangulo Sierpinski,active_set,0.3205
+32,Mandelbrot,full_plane,0.5723
+32,Mandelbrot,active_set,0.2059
+32,Julia,full_plane,0.5527
+32,Julia,active_set,0.0849
+32,Burning Ship,full_plane,0.7203
+32,Burning Ship,active_set,0.1709
+32,Tricorn,full_plane,0.5064
+32,Tricorn,active_set,0.0912
+32,Multibrot,full_plane,0.6535
+32,Multibrot,active_set,0.2734
+32,Celtic,full_plane,0.8015
+32,Celtic,active_set,0.2228
+32,Buffalo,full_plane,0.8119
+32,Buffalo,active_set,0.3042
+32,Phoenix,full_plane,0.8844
+32,Phoenix,active_set,0.1778
+32,Nova,full_plane,2.4889
+32,Nova,active_set,0.5859
+32,Magnet 1,full_plane,2.2038
+32,Magnet 1,active_set,0.9355
+32,Newton,full_plane,0.6903
+32,Newton,active_set,0.1654
+32,Halley,full_plane,0.3557
+32,Halley,active_set,0.1714
+32,Lyapunov,full_plane,1.4040
+32,Lyapunov,active_set,0.7498
+32,Clifford,full_plane,2.1088
+32,Clifford,active_set,1.7621
+32,De Jong,full_plane,2.3981
+32,De Jong,active_set,2.0514
+32,Tinkerbell,full_plane,1.0359
+32,Tinkerbell,active_set,0.7312
+32,Popcorn,full_plane,1.0600
+32,Popcorn,active_set,1.0572
+32,Helecho de Barnsley,full_plane,0.4043
+32,Helecho de Barnsley,active_set,0.4080
+32,Triangulo Sierpinski,full_plane,0.3323
+32,Triangulo Sierpinski,active_set,0.3303
+33,Mandelbrot,full_plane,0.5898
+33,Mandelbrot,active_set,0.2054
+33,Julia,full_plane,0.5470
+33,Julia,active_set,0.0858
+33,Burning Ship,full_plane,0.7130
+33,Burning Ship,active_set,0.1696
+33,Tricorn,full_plane,0.5093
+33,Tricorn,active_set,0.0913
+33,Multibrot,full_plane,0.6567
+33,Multibrot,active_set,0.2732
+33,Celtic,full_plane,0.8185
+33,Celtic,active_set,0.2176
+33,Buffalo,full_plane,0.8257
+33,Buffalo,active_set,0.2932
+33,Phoenix,full_plane,0.9534
+33,Phoenix,active_set,0.2426
+33,Nova,full_plane,2.2768
+33,Nova,active_set,0.5698
+33,Magnet 1,full_plane,2.0476
+33,Magnet 1,active_set,0.9575
+33,Newton,full_plane,0.6478
+33,Newton,active_set,0.1590
+33,Halley,full_plane,0.3307
+33,Halley,active_set,0.1627
+33,Lyapunov,full_plane,1.3566
+33,Lyapunov,active_set,0.7459
+33,Clifford,full_plane,2.1124
+33,Clifford,active_set,1.8479
+33,De Jong,full_plane,2.3983
+33,De Jong,active_set,2.1095
+33,Tinkerbell,full_plane,1.0733
+33,Tinkerbell,active_set,0.8114
+33,Popcorn,full_plane,0.9798
+33,Popcorn,active_set,0.9891
+33,Helecho de Barnsley,full_plane,0.3884
+33,Helecho de Barnsley,active_set,0.3896
+33,Triangulo Sierpinski,full_plane,0.3213
+33,Triangulo Sierpinski,active_set,0.3212
+34,Mandelbrot,full_plane,0.5537
+34,Mandelbrot,active_set,0.1991
+34,Julia,full_plane,0.5497
+34,Julia,active_set,0.0803
+34,Burning Ship,full_plane,0.7045
+34,Burning Ship,active_set,0.1706
+34,Tricorn,full_plane,0.5064
+34,Tricorn,active_set,0.0892
+34,Multibrot,full_plane,0.6305
+34,Multibrot,active_set,0.2960
+34,Celtic,full_plane,0.7364
+34,Celtic,active_set,0.2239
+34,Buffalo,full_plane,0.8210
+34,Buffalo,active_set,0.3604
+34,Phoenix,full_plane,0.8299
+34,Phoenix,active_set,0.1734
+34,Nova,full_plane,2.2680
+34,Nova,active_set,0.5594
+34,Magnet 1,full_plane,2.0291
+34,Magnet 1,active_set,0.9366
+34,Newton,full_plane,0.6723
+34,Newton,active_set,0.1691
+34,Halley,full_plane,0.3318
+34,Halley,active_set,0.1626
+34,Lyapunov,full_plane,1.4545
+34,Lyapunov,active_set,0.7590
+34,Clifford,full_plane,2.1405
+34,Clifford,active_set,1.8455
+34,De Jong,full_plane,2.4073
+34,De Jong,active_set,2.1146
+34,Tinkerbell,full_plane,1.0814
+34,Tinkerbell,active_set,0.7857
+34,Popcorn,full_plane,1.0049
+34,Popcorn,active_set,1.0087
+34,Helecho de Barnsley,full_plane,0.4083
+34,Helecho de Barnsley,active_set,0.4083
+34,Triangulo Sierpinski,full_plane,0.3288
+34,Triangulo Sierpinski,active_set,0.3286
+35,Mandelbrot,full_plane,0.5646
+35,Mandelbrot,active_set,0.1984
+35,Julia,full_plane,0.5307
+35,Julia,active_set,0.0805
+35,Burning Ship,full_plane,0.6872
+35,Burning Ship,active_set,0.1699
+35,Tricorn,full_plane,0.5030
+35,Tricorn,active_set,0.0877
+35,Multibrot,full_plane,0.6204
+35,Multibrot,active_set,0.2945
+35,Celtic,full_plane,0.7578
+35,Celtic,active_set,0.2216
+35,Buffalo,full_plane,0.8546
+35,Buffalo,active_set,0.3496
+35,Phoenix,full_plane,0.8438
+35,Phoenix,active_set,0.1692
+35,Nova,full_plane,2.2633
+35,Nova,active_set,0.5572
+35,Magnet 1,full_plane,1.9852
+35,Magnet 1,active_set,0.9347
+35,Newton,full_plane,0.6617
+35,Newton,active_set,0.1591
+35,Halley,full_plane,0.3328
+35,Halley,active_set,0.1623
+35,Lyapunov,full_plane,1.3658
+35,Lyapunov,active_set,0.7405
+35,Clifford,full_plane,2.1184
+35,Clifford,active_set,1.8316
+35,De Jong,full_plane,2.4187
+35,De Jong,active_set,2.1298
+35,Tinkerbell,full_plane,1.0742
+35,Tinkerbell,active_set,0.7761
+35,Popcorn,full_plane,1.0052
+35,Popcorn,active_set,1.0153
+35,Helecho de Barnsley,full_plane,0.4031
+35,Helecho de Barnsley,active_set,0.4037
+35,Triangulo Sierpinski,full_plane,0.3284
+35,Triangulo Sierpinski,active_set,0.3283
+36,Mandelbrot,full_plane,0.5531
+36,Mandelbrot,active_set,0.1986
+36,Julia,full_plane,0.5286
+36,Julia,active_set,0.0809
+36,Burning Ship,full_plane,0.7070
+36,Burning Ship,active_set,0.1721
+36,Tricorn,full_plane,0.4968
+36,Tricorn,active_set,0.0896
+36,Multibrot,full_plane,0.6298
+36,Multibrot,active_set,0.2954
+36,Celtic,full_plane,0.7687
+36,Celtic,active_set,0.2203
+36,Buffalo,full_plane,0.8089
+36,Buffalo,active_set,0.3542
+36,Phoenix,full_plane,0.8380
+36,Phoenix,active_set,0.1738
+36,Nova,full_plane,2.2523
+36,Nova,active_set,0.5579
+36,Magnet 1,full_plane,2.0496
+36,Magnet 1,active_set,0.9379
+36,Newton,full_plane,0.6550
+36,Newton,active_set,0.1595
+36,Halley,full_plane,0.3364
+36,Halley,active_set,0.1632
+36,Lyapunov,full_plane,1.2712
+36,Lyapunov,active_set,0.7482
+36,Clifford,full_plane,2.1116
+36,Clifford,active_set,1.8250
+36,De Jong,full_plane,2.3980
+36,De Jong,active_set,2.1017
+36,Tinkerbell,full_plane,1.0709
+36,Tinkerbell,active_set,0.7771
+36,Popcorn,full_plane,1.0110
+36,Popcorn,active_set,1.0123
+36,Helecho de Barnsley,full_plane,0.4026
+36,Helecho de Barnsley,active_set,0.4059
+36,Triangulo Sierpinski,full_plane,0.3293
+36,Triangulo Sierpinski,active_set,0.3285
+37,Mandelbrot,full_plane,0.5528
+37,Mandelbrot,active_set,0.2007
+37,Julia,full_plane,0.5035
+37,Julia,active_set,0.0814
+37,Burning Ship,full_plane,0.6567
+37,Burning Ship,active_set,0.1729
+37,Tricorn,full_plane,0.4862
+37,Tricorn,active_set,0.0891
+37,Multibrot,full_plane,0.6417
+37,Multibrot,active_set,0.2991
+37,Celtic,full_plane,0.7639
+37,Celtic,active_set,0.2212
+37,Buffalo,full_plane,0.8001
+37,Buffalo,active_set,0.3419
+37,Phoenix,full_plane,0.8059
+37,Phoenix,active_set,0.1801
+37,Nova,full_plane,2.1881
+37,Nova,active_set,0.5537
+37,Magnet 1,full_plane,2.0202
+37,Magnet 1,active_set,0.9461
+37,Newton,full_plane,0.6440
+37,Newton,active_set,0.1595
+37,Halley,full_plane,0.3288
+37,Halley,active_set,0.1642
+37,Lyapunov,full_plane,1.2707
+37,Lyapunov,active_set,0.7466
+37,Clifford,full_plane,2.1240
+37,Clifford,active_set,1.8360
+37,De Jong,full_plane,2.3925
+37,De Jong,active_set,2.1330
+37,Tinkerbell,full_plane,1.0674
+37,Tinkerbell,active_set,0.7811
+37,Popcorn,full_plane,1.0040
+37,Popcorn,active_set,1.0139
+37,Helecho de Barnsley,full_plane,0.3902
+37,Helecho de Barnsley,active_set,0.3930
+37,Triangulo Sierpinski,full_plane,0.3256
+37,Triangulo Sierpinski,active_set,0.3211
+38,Mandelbrot,full_plane,0.5572
+38,Mandelbrot,active_set,0.2032
+38,Julia,full_plane,0.5345
+38,Julia,active_set,0.0822
+38,Burning Ship,full_plane,0.6762
+38,Burning Ship,active_set,0.1727
+38,Tricorn,full_plane,0.4952
+38,Tricorn,active_set,0.0866
+38,Multibrot,full_plane,0.6279
+38,Multibrot,active_set,0.2962
+38,Celtic,full_plane,0.7531
+38,Celtic,active_set,0.2247
+38,Buffalo,full_plane,0.7982
+38,Buffalo,active_set,0.3482
+38,Phoenix,full_plane,0.8323
+38,Phoenix,active_set,0.1737
+38,Nova,full_plane,2.2477
+38,Nova,active_set,0.5582
+38,Magnet 1,full_plane,2.0826
+38,Magnet 1,active_set,0.9524
+38,Newton,full_plane,0.6517
+38,Newton,active_set,0.1621
+38,Halley,full_plane,0.3324
+38,Halley,active_set,0.1613
+38,Lyapunov,full_plane,1.2728
+38,Lyapunov,active_set,0.7455
+38,Clifford,full_plane,2.1268
+38,Clifford,active_set,1.8227
+38,De Jong,full_plane,2.3930
+38,De Jong,active_set,2.1333
+38,Tinkerbell,full_plane,1.0716
+38,Tinkerbell,active_set,0.7688
+38,Popcorn,full_plane,0.9976
+38,Popcorn,active_set,1.0120
+38,Helecho de Barnsley,full_plane,0.3932
+38,Helecho de Barnsley,active_set,0.3950
+38,Triangulo Sierpinski,full_plane,0.3206
+38,Triangulo Sierpinski,active_set,0.3189
+39,Mandelbrot,full_plane,0.5281
+39,Mandelbrot,active_set,0.1996
+39,Julia,full_plane,0.5251
+39,Julia,active_set,0.0805
+39,Burning Ship,full_plane,0.6756
+39,Burning Ship,active_set,0.1686
+39,Tricorn,full_plane,0.4961
+39,Tricorn,active_set,0.0908
+39,Multibrot,full_plane,0.6315
+39,Multibrot,active_set,0.2972
+39,Celtic,full_plane,0.7648
+39,Celtic,active_set,0.2196
+39,Buffalo,full_plane,0.7841
+39,Buffalo,active_set,0.3425
+39,Phoenix,full_plane,0.8120
+39,Phoenix,active_set,0.1759
+39,Nova,full_plane,2.2967
+39,Nova,active_set,0.5564
+39,Magnet 1,full_plane,2.0820
+39,Magnet 1,active_set,0.9423
+39,Newton,full_plane,0.6466
+39,Newton,active_set,0.1606
+39,Halley,full_plane,0.3306
+39,Halley,active_set,0.1669
+39,Lyapunov,full_plane,1.2709
+39,Lyapunov,active_set,0.7672
+39,Clifford,full_plane,2.1184
+39,Clifford,active_set,1.8397
+39,De Jong,full_plane,2.4038
+39,De Jong,active_set,2.1205
+39,Tinkerbell,full_plane,1.0520
+39,Tinkerbell,active_set,0.7982
+39,Popcorn,full_plane,0.9864
+39,Popcorn,active_set,1.0219
+39,Helecho de Barnsley,full_plane,0.4019
+39,Helecho de Barnsley,active_set,0.3953
+39,Triangulo Sierpinski,full_plane,0.3250
+39,Triangulo Sierpinski,active_set,0.3232
+40,Mandelbrot,full_plane,0.5518
+40,Mandelbrot,active_set,0.1976
+40,Julia,full_plane,0.5261
+40,Julia,active_set,0.0797
+40,Burning Ship,full_plane,0.6646
+40,Burning Ship,active_set,0.1697
+40,Tricorn,full_plane,0.5010
+40,Tricorn,active_set,0.0886
+40,Multibrot,full_plane,0.6343
+40,Multibrot,active_set,0.2930
+40,Celtic,full_plane,0.7538
+40,Celtic,active_set,0.2189
+40,Buffalo,full_plane,0.7838
+40,Buffalo,active_set,0.3419
+40,Phoenix,full_plane,0.7989
+40,Phoenix,active_set,0.1734
+40,Nova,full_plane,2.2386
+40,Nova,active_set,0.5563
+40,Magnet 1,full_plane,2.0304
+40,Magnet 1,active_set,0.9574
+40,Newton,full_plane,0.6677
+40,Newton,active_set,0.1607
+40,Halley,full_plane,0.3309
+40,Halley,active_set,0.1646
+40,Lyapunov,full_plane,1.3762
+40,Lyapunov,active_set,0.7416
+40,Clifford,full_plane,2.1440
+40,Clifford,active_set,1.8374
+40,De Jong,full_plane,2.4371
+40,De Jong,active_set,2.1197
+40,Tinkerbell,full_plane,1.0621
+40,Tinkerbell,active_set,0.7729
+40,Popcorn,full_plane,0.9900
+40,Popcorn,active_set,1.0118
+40,Helecho de Barnsley,full_plane,0.3958
+40,Helecho de Barnsley,active_set,0.3862
+40,Triangulo Sierpinski,full_plane,0.3206
+40,Triangulo Sierpinski,active_set,0.3214
+41,Mandelbrot,full_plane,0.5498
+41,Mandelbrot,active_set,0.1991
+41,Julia,full_plane,0.5199
+41,Julia,active_set,0.0807
+41,Burning Ship,full_plane,0.6846
+41,Burning Ship,active_set,0.1716
+41,Tricorn,full_plane,0.4955
+41,Tricorn,active_set,0.0880
+41,Multibrot,full_plane,0.6280
+41,Multibrot,active_set,0.2924
+41,Celtic,full_plane,0.7502
+41,Celtic,active_set,0.2196
+41,Buffalo,full_plane,0.7722
+41,Buffalo,active_set,0.3407
+41,Phoenix,full_plane,0.7995
+41,Phoenix,active_set,0.1870
+41,Nova,full_plane,2.3095
+41,Nova,active_set,0.5715
+41,Magnet 1,full_plane,2.0448
+41,Magnet 1,active_set,0.9390
+41,Newton,full_plane,0.6494
+41,Newton,active_set,0.1614
+41,Halley,full_plane,0.3381
+41,Halley,active_set,0.1675
+41,Lyapunov,full_plane,1.2799
+41,Lyapunov,active_set,0.7314
+41,Clifford,full_plane,2.1183
+41,Clifford,active_set,1.8475
+41,De Jong,full_plane,2.4070
+41,De Jong,active_set,2.1341
+41,Tinkerbell,full_plane,1.0982
+41,Tinkerbell,active_set,0.7570
+41,Popcorn,full_plane,0.9945
+41,Popcorn,active_set,1.0116
+41,Helecho de Barnsley,full_plane,0.4025
+41,Helecho de Barnsley,active_set,0.3924
+41,Triangulo Sierpinski,full_plane,0.3218
+41,Triangulo Sierpinski,active_set,0.3206
+42,Mandelbrot,full_plane,0.5638
+42,Mandelbrot,active_set,0.1996
+42,Julia,full_plane,0.5262
+42,Julia,active_set,0.0816
+42,Burning Ship,full_plane,0.7021
+42,Burning Ship,active_set,0.1707
+42,Tricorn,full_plane,0.4854
+42,Tricorn,active_set,0.0874
+42,Multibrot,full_plane,0.6307
+42,Multibrot,active_set,0.2924
+42,Celtic,full_plane,0.7962
+42,Celtic,active_set,0.2231
+42,Buffalo,full_plane,0.8106
+42,Buffalo,active_set,0.3375
+42,Phoenix,full_plane,0.8143
+42,Phoenix,active_set,0.1686
+42,Nova,full_plane,2.2541
+42,Nova,active_set,0.5556
+42,Magnet 1,full_plane,2.0232
+42,Magnet 1,active_set,0.9488
+42,Newton,full_plane,0.6499
+42,Newton,active_set,0.1590
+42,Halley,full_plane,0.3278
+42,Halley,active_set,0.1653
+42,Lyapunov,full_plane,1.3448
+42,Lyapunov,active_set,0.7371
+42,Clifford,full_plane,2.1189
+42,Clifford,active_set,1.8378
+42,De Jong,full_plane,2.3871
+42,De Jong,active_set,2.0956
+42,Tinkerbell,full_plane,1.0494
+42,Tinkerbell,active_set,0.7474
+42,Popcorn,full_plane,0.9743
+42,Popcorn,active_set,1.0138
+42,Helecho de Barnsley,full_plane,0.3913
+42,Helecho de Barnsley,active_set,0.4068
+42,Triangulo Sierpinski,full_plane,0.3219
+42,Triangulo Sierpinski,active_set,0.3195
+43,Mandelbrot,full_plane,0.5474
+43,Mandelbrot,active_set,0.1971
+43,Julia,full_plane,0.5144
+43,Julia,active_set,0.0808
+43,Burning Ship,full_plane,0.6817
+43,Burning Ship,active_set,0.1704
+43,Tricorn,full_plane,0.4828
+43,Tricorn,active_set,0.0875
+43,Multibrot,full_plane,0.6306
+43,Multibrot,active_set,0.2996
+43,Celtic,full_plane,0.7657
+43,Celtic,active_set,0.2182
+43,Buffalo,full_plane,0.7725
+43,Buffalo,active_set,0.3371
+43,Phoenix,full_plane,0.7902
+43,Phoenix,active_set,0.1708
+43,Nova,full_plane,2.2529
+43,Nova,active_set,0.5658
+43,Magnet 1,full_plane,2.0271
+43,Magnet 1,active_set,0.9708
+43,Newton,full_plane,0.6525
+43,Newton,active_set,0.1581
+43,Halley,full_plane,0.3311
+43,Halley,active_set,0.1609
+43,Lyapunov,full_plane,1.2911
+43,Lyapunov,active_set,0.7275
+43,Clifford,full_plane,2.1185
+43,Clifford,active_set,2.0653
+43,De Jong,full_plane,2.4938
+43,De Jong,active_set,2.2119
+43,Tinkerbell,full_plane,1.1264
+43,Tinkerbell,active_set,0.7917
+43,Popcorn,full_plane,1.0383
+43,Popcorn,active_set,1.0613
+43,Helecho de Barnsley,full_plane,0.4138
+43,Helecho de Barnsley,active_set,0.4142
+43,Triangulo Sierpinski,full_plane,0.3336
+43,Triangulo Sierpinski,active_set,0.3319
+44,Mandelbrot,full_plane,0.5816
+44,Mandelbrot,active_set,0.2100
+44,Julia,full_plane,0.5441
+44,Julia,active_set,0.0829
+44,Burning Ship,full_plane,0.7087
+44,Burning Ship,active_set,0.1812
+44,Tricorn,full_plane,0.5116
+44,Tricorn,active_set,0.0932
+44,Multibrot,full_plane,0.6592
+44,Multibrot,active_set,0.3088
+44,Celtic,full_plane,0.7894
+44,Celtic,active_set,0.2370
+44,Buffalo,full_plane,0.8501
+44,Buffalo,active_set,0.3569
+44,Phoenix,full_plane,0.8345
+44,Phoenix,active_set,0.1831
+44,Nova,full_plane,2.3847
+44,Nova,active_set,0.5814
+44,Magnet 1,full_plane,2.0877
+44,Magnet 1,active_set,0.9854
+44,Newton,full_plane,0.6637
+44,Newton,active_set,0.1669
+44,Halley,full_plane,0.3421
+44,Halley,active_set,0.1699
+44,Lyapunov,full_plane,1.3954
+44,Lyapunov,active_set,0.7996
+44,Clifford,full_plane,2.3235
+44,Clifford,active_set,1.9222
+44,De Jong,full_plane,2.4733
+44,De Jong,active_set,2.1534
+44,Tinkerbell,full_plane,1.1483
+44,Tinkerbell,active_set,0.8283
+44,Popcorn,full_plane,1.0269
+44,Popcorn,active_set,1.0314
+44,Helecho de Barnsley,full_plane,0.4052
+44,Helecho de Barnsley,active_set,0.3993
+44,Triangulo Sierpinski,full_plane,0.3306
+44,Triangulo Sierpinski,active_set,0.3313
+45,Mandelbrot,full_plane,0.5597
+45,Mandelbrot,active_set,0.2077
+45,Julia,full_plane,0.5699
+45,Julia,active_set,0.0854
+45,Burning Ship,full_plane,0.7208
+45,Burning Ship,active_set,0.1802
+45,Tricorn,full_plane,0.5251
+45,Tricorn,active_set,0.0927
+45,Multibrot,full_plane,0.6587
+45,Multibrot,active_set,0.3000
+45,Celtic,full_plane,0.8248
+45,Celtic,active_set,0.2282
+45,Buffalo,full_plane,0.8222
+45,Buffalo,active_set,0.3694
+45,Phoenix,full_plane,0.8783
+45,Phoenix,active_set,0.1889
+45,Nova,full_plane,2.3813
+45,Nova,active_set,0.5752
+45,Magnet 1,full_plane,2.1683
+45,Magnet 1,active_set,0.9680
+45,Newton,full_plane,0.6800
+45,Newton,active_set,0.1657
+45,Halley,full_plane,0.3399
+45,Halley,active_set,0.1671
+45,Lyapunov,full_plane,1.3943
+45,Lyapunov,active_set,0.7775
+45,Clifford,full_plane,2.1918
+45,Clifford,active_set,1.8988
+45,De Jong,full_plane,2.4752
+45,De Jong,active_set,2.2016
+45,Tinkerbell,full_plane,1.1406
+45,Tinkerbell,active_set,0.8125
+45,Popcorn,full_plane,1.0392
+45,Popcorn,active_set,1.0397
+45,Helecho de Barnsley,full_plane,0.4170
+45,Helecho de Barnsley,active_set,0.4211
+45,Triangulo Sierpinski,full_plane,0.3424
+45,Triangulo Sierpinski,active_set,0.3399
+46,Mandelbrot,full_plane,0.5841
+46,Mandelbrot,active_set,0.2077
+46,Julia,full_plane,0.5242
+46,Julia,active_set,0.0800
+46,Burning Ship,full_plane,0.6843
+46,Burning Ship,active_set,0.1819
+46,Tricorn,full_plane,0.5093
+46,Tricorn,active_set,0.0890
+46,Multibrot,full_plane,0.6488
+46,Multibrot,active_set,0.3043
+46,Celtic,full_plane,0.7816
+46,Celtic,active_set,0.2456
+46,Buffalo,full_plane,0.8607
+46,Buffalo,active_set,0.3701
+46,Phoenix,full_plane,0.8597
+46,Phoenix,active_set,0.1826
+46,Nova,full_plane,2.2945
+46,Nova,active_set,0.5828
+46,Magnet 1,full_plane,2.0781
+46,Magnet 1,active_set,0.9699
+46,Newton,full_plane,0.6786
+46,Newton,active_set,0.1620
+46,Halley,full_plane,0.3380
+46,Halley,active_set,0.1691
+46,Lyapunov,full_plane,1.4039
+46,Lyapunov,active_set,0.7926
+46,Clifford,full_plane,2.1663
+46,Clifford,active_set,1.9116
+46,De Jong,full_plane,2.4486
+46,De Jong,active_set,2.1640
+46,Tinkerbell,full_plane,1.1444
+46,Tinkerbell,active_set,0.8052
+46,Popcorn,full_plane,1.0083
+46,Popcorn,active_set,1.0308
+46,Helecho de Barnsley,full_plane,0.4075
+46,Helecho de Barnsley,active_set,0.4044
+46,Triangulo Sierpinski,full_plane,0.3374
+46,Triangulo Sierpinski,active_set,0.3320
+47,Mandelbrot,full_plane,0.5864
+47,Mandelbrot,active_set,0.2064
+47,Julia,full_plane,0.5485
+47,Julia,active_set,0.0828
+47,Burning Ship,full_plane,0.7062
+47,Burning Ship,active_set,0.1806
+47,Tricorn,full_plane,0.5305
+47,Tricorn,active_set,0.0925
+47,Multibrot,full_plane,0.6696
+47,Multibrot,active_set,0.3209
+47,Celtic,full_plane,0.8384
+47,Celtic,active_set,0.2382
+47,Buffalo,full_plane,0.8620
+47,Buffalo,active_set,0.3736
+47,Phoenix,full_plane,0.8409
+47,Phoenix,active_set,0.1764
+47,Nova,full_plane,2.3300
+47,Nova,active_set,0.5889
+47,Magnet 1,full_plane,2.1205
+47,Magnet 1,active_set,0.9709
+47,Newton,full_plane,0.7068
+47,Newton,active_set,0.1667
+47,Halley,full_plane,0.3434
+47,Halley,active_set,0.1677
+47,Lyapunov,full_plane,1.4719
+47,Lyapunov,active_set,0.7883
+47,Clifford,full_plane,2.1529
+47,Clifford,active_set,1.8743
+47,De Jong,full_plane,2.4883
+47,De Jong,active_set,2.2533
+47,Tinkerbell,full_plane,1.0962
+47,Tinkerbell,active_set,0.7763
+47,Popcorn,full_plane,0.9960
+47,Popcorn,active_set,1.0106
+47,Helecho de Barnsley,full_plane,0.4017
+47,Helecho de Barnsley,active_set,0.4038
+47,Triangulo Sierpinski,full_plane,0.3315
+47,Triangulo Sierpinski,active_set,0.3339
+48,Mandelbrot,full_plane,0.5755
+48,Mandelbrot,active_set,0.2054
+48,Julia,full_plane,0.5456
+48,Julia,active_set,0.0880
+48,Burning Ship,full_plane,0.7205
+48,Burning Ship,active_set,0.1865
+48,Tricorn,full_plane,0.5016
+48,Tricorn,active_set,0.0900
+48,Multibrot,full_plane,0.6742
+48,Multibrot,active_set,0.3267
+48,Celtic,full_plane,0.8074
+48,Celtic,active_set,0.2366
+48,Buffalo,full_plane,0.8234
+48,Buffalo,active_set,0.3582
+48,Phoenix,full_plane,0.8372
+48,Phoenix,active_set,0.1826
+48,Nova,full_plane,2.4262
+48,Nova,active_set,0.5798
+48,Magnet 1,full_plane,2.1633
+48,Magnet 1,active_set,0.9935
+48,Newton,full_plane,0.6964
+48,Newton,active_set,0.1695
+48,Halley,full_plane,0.3524
+48,Halley,active_set,0.1714
+48,Lyapunov,full_plane,1.4021
+48,Lyapunov,active_set,0.7626
+48,Clifford,full_plane,2.1536
+48,Clifford,active_set,1.8824
+48,De Jong,full_plane,2.5110
+48,De Jong,active_set,2.2463
+48,Tinkerbell,full_plane,1.1141
+48,Tinkerbell,active_set,0.7862
+48,Popcorn,full_plane,1.0042
+48,Popcorn,active_set,1.0214
+48,Helecho de Barnsley,full_plane,0.4086
+48,Helecho de Barnsley,active_set,0.4130
+48,Triangulo Sierpinski,full_plane,0.3348
+48,Triangulo Sierpinski,active_set,0.3309
+49,Mandelbrot,full_plane,0.5639
+49,Mandelbrot,active_set,0.2023
+49,Julia,full_plane,0.5483
+49,Julia,active_set,0.0825
+49,Burning Ship,full_plane,0.7244
+49,Burning Ship,active_set,0.1818
+49,Tricorn,full_plane,0.5482
+49,Tricorn,active_set,0.0984
+49,Multibrot,full_plane,0.6812
+49,Multibrot,active_set,0.3294
+49,Celtic,full_plane,0.8303
+49,Celtic,active_set,0.2318
+49,Buffalo,full_plane,0.8324
+49,Buffalo,active_set,0.3603
+49,Phoenix,full_plane,0.8326
+49,Phoenix,active_set,0.1806
+49,Nova,full_plane,2.2751
+49,Nova,active_set,0.5727
+49,Magnet 1,full_plane,2.1522
+49,Magnet 1,active_set,1.0014
+49,Newton,full_plane,0.7152
+49,Newton,active_set,0.1653
+49,Halley,full_plane,0.3552
+49,Halley,active_set,0.1655
+49,Lyapunov,full_plane,1.4214
+49,Lyapunov,active_set,0.7603
+49,Clifford,full_plane,2.1523
+49,Clifford,active_set,1.8892
+49,De Jong,full_plane,2.5122
+49,De Jong,active_set,2.1733
+49,Tinkerbell,full_plane,1.0891
+49,Tinkerbell,active_set,0.7872
+49,Popcorn,full_plane,0.9885
+49,Popcorn,active_set,1.0233
+49,Helecho de Barnsley,full_plane,0.4134
+49,Helecho de Barnsley,active_set,0.4211
+49,Triangulo Sierpinski,full_plane,0.3401
+49,Triangulo Sierpinski,active_set,0.3319
+50,Mandelbrot,full_plane,0.5843
+50,Mandelbrot,active_set,0.2187
+50,Julia,full_plane,0.5600
+50,Julia,active_set,0.0855
+50,Burning Ship,full_plane,0.7491
+50,Burning Ship,active_set,0.1791
+50,Tricorn,full_plane,0.5456
+50,Tricorn,active_set,0.0927
+50,Multibrot,full_plane,0.6638
+50,Multibrot,active_set,0.3017
+50,Celtic,full_plane,0.7646
+50,Celtic,active_set,0.2271
+50,Buffalo,full_plane,0.8248
+50,Buffalo,active_set,0.3591
+50,Phoenix,full_plane,0.8484
+50,Phoenix,active_set,0.1827
+50,Nova,full_plane,2.3209
+50,Nova,active_set,0.5735
+50,Magnet 1,full_plane,2.1449
+50,Magnet 1,active_set,1.0399
+50,Newton,full_plane,0.7023
+50,Newton,active_set,0.1667
+50,Halley,full_plane,0.3513
+50,Halley,active_set,0.1722
+50,Lyapunov,full_plane,1.2780
+50,Lyapunov,active_set,0.7593
+50,Clifford,full_plane,2.1352
+50,Clifford,active_set,1.8711
+50,De Jong,full_plane,2.6672
+50,De Jong,active_set,2.1848
+50,Tinkerbell,full_plane,1.1078
+50,Tinkerbell,active_set,0.7925
+50,Popcorn,full_plane,0.9995
+50,Popcorn,active_set,1.0104
+50,Helecho de Barnsley,full_plane,0.4212
+50,Helecho de Barnsley,active_set,0.4330
+50,Triangulo Sierpinski,full_plane,0.3444
+50,Triangulo Sierpinski,active_set,0.3429

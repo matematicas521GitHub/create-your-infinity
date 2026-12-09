@@ -1,0 +1,14 @@
+{
+ "fractal": "Magnet 1",
+ "view": [
+  0.0,
+  0.0,
+  4.0
+ ],
+ "iter": 200,
+ "W": 800,
+ "H": 560,
+ "max_abs_diff_postfix": 0.0,
+ "max_abs_diff_prefix": 198.76356506347656,
+ "pixels_differing_prefix": 288619
+}
