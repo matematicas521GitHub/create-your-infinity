@@ -1,8 +1,8 @@
-# Create Your Infinity (`v3.3-audit`)
+# Create Your Infinity (`v3.3.1-audit`)
 
 **A unified, notebook-native, vectorized framework for the reproducible, interactive exploration of escape-time, root-finding, and chaotic dynamical fractals.**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025361.svg)](https://doi.org/10.5281/zenodo.25025361)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025360.svg)](https://doi.org/10.5281/zenodo.25025360)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--5132--2769-A6CE39.svg)](https://orcid.org/0000-0002-5132-2769)
@@ -76,10 +76,9 @@ Every benchmark uses **$N = 50$ runs** per configuration at $800 \times 560$ pix
 
 ## Quickstart
 ### 1. Google Colab (zero installation)
-Click the Open in Colab badge at the top of this page, or open Google Colab and select File → Open notebook → GitHub, entering matematicas521GitHub/create-your-infinity
+Click the Open in Colab badge at the top of this page, or open Google Colab and select File → Open notebook → GitHub, entering matematicas521GitHub/create-your-infinity.
 
 ### 2. Local installation (Python ≥ 3.10)
-
 ```bash
 git clone [https://github.com/matematicas521GitHub/create-your-infinity.git](https://github.com/matematicas521GitHub/create-your-infinity.git)
 cd create-your-infinity
@@ -93,6 +92,7 @@ The reference environment is Python 3.12.16, NumPy 2.1.3, and Matplotlib 3.9.2 o
 Run the entire validation suite at once via pytest:
 
 ```bash
+pytest -v
 python tests/test_presets.py       # Applies every UI preset and mounts the check sheet
 python tests/test_render.py        # Checks the render pipeline
 python tests/test_candidatos.py    # Tests candidate fractals
@@ -119,10 +119,10 @@ If you use this software, please cite both the software archive and the companio
 @software{hernandez_gomez_2026_create_your_infinity,
   author    = {Hernández-Gómez, Fernando José},
   title     = {{Create Your Infinity: A Unified Vectorized Framework for Reproducible Interactive Exploration of Escape-Time, Root-Finding, and Chaotic Dynamical Fractals in Computational Notebooks}},
-  version   = {3.3-audit},
+  version   = {3.3.1-audit},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25025361},
+  doi       = {10.5281/zenodo.25025360},
   url       = {[https://github.com/matematicas521GitHub/create-your-infinity](https://github.com/matematicas521GitHub/create-your-infinity)}
 }
 
