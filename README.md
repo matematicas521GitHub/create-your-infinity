@@ -52,17 +52,39 @@ All benchmarks are evaluated over **$N = 50$ runs** per configuration at $800 \t
 ├── figs/                                # Publication figures (300 dpi PNG)
 └── tmp/                                 # Local scratch directory generated during experiment runs
 
+Quickstart
+1. Google Colab (Zero Install)
+Click the Open in Colab badge at the top of this page, or open directly via:
+
+File → Open notebook → GitHub → matematicas521GitHub/create-your-infinity
+
+2. Local Installation (Python ≥ 3.10)
 git clone https://github.com/matematicas521GitHub/create-your-infinity.git
 cd create-your-infinity
 pip install -r requirements.txt
 jupyter lab notebooks/CREATE_YOUR_INFINITY_3.3_MathFest.ipynb
 
+3. Validation Suites
 python tests/test_presets.py       # Applies every UI preset and mounts the check sheet
 python tests/test_render.py        # Verifies render pipeline sanity
 python tests/test_candidatos.py    # Tests candidate fractals
 python tests/test_notebook_e2e.py  # Runs end-to-end notebook execution
 python tests/test_ui.py            # Tests legacy v3.2 UI
 python tests/test_ui_33.py         # Tests v3.3 UI
+
+Reproducibility & FAIR Compliance
+This repository adheres to the FAIR principles for research software:
+
+Frozen verification data: verification/ archives the exact JSON, CSV, and log artifacts supporting every statistical claim in the manuscript (benchmark statistics, decay fits, warm-start metrics, fidelity checks, Lucas IQR, and the Algorithm 3 pilot).
+
+Deterministic seeds: All stochastic routines (auto-framing clouds, IFS point clouds) use fixed, documented random seeds (seed=7, seed=3, seed=5, etc.).
+
+Bit-exact protocol: experiments/pilot_alg3.py reproduces the Algorithm 3 pilot (m_min=1, m_max=10, ρ_min=0.95) and verifies bit-exactness against the published reference kernel.
+
+Figure regeneration: Experiment scripts write temporary outputs to tmp/, and publication figures are regenerated into figs/ via experiments/paper_figs.py.
+
+How to Cite
+If you use this software in your research, please cite both the software archive and the companion manuscript. Machine-readable metadata is available in CITATION.cff and .zenodo.json.
 
 @software{hernandez_gomez_2026_create_your_infinity,
   author       = {Hernández-Gómez, Fernando José},
@@ -82,12 +104,13 @@ python tests/test_ui_33.py         # Tests v3.3 UI
   note         = {Submitted}
 }
 
-## Contact
+Contact
+Fernando José Hernández-Gómez
 
-**Fernando José Hernández-Gómez**  
-Keiser University Latin American Campus (KULAC–San Marcos) & Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)  
-Email: [matematicas527@gmail.com](mailto:matematicas527@gmail.com) | ORCID: [0000-0002-5132-2769](https://orcid.org/0000-0002-5132-2769)
+Keiser University Latin American Campus (KULAC–San Marcos) & Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)
 
-## License
+Email: matematicas527@gmail.com | ORCID: 0000-0002-5132-2769
 
-This project is released under the MIT License. See [LICENSE](LICENSE) for full details.
+License
+This project is released under the MIT License. See LICENSE for full details.
+
