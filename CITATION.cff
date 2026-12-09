@@ -1,15 +1,14 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it using the metadata in this file (and the Zenodo DOI once minted), together with the accompanying manuscript."
-title: "create-your-infinity: A Unified Vectorized Framework for Reproducible Interactive Exploration of Escape-Time, Root-Finding, and Chaotic Dynamical Fractals in Computational Notebooks (v3.3-audit)"
-authors:cff-version: 1.2.0
-type: software
 message: >-
-  If you use this software, please cite it using the metadata in this file
-  (and the Zenodo DOI once minted), together with the accompanying manuscript.
+  If you use this software in your research, please cite both the repository
+  (using the Zenodo DOI once minted) and the accompanying manuscript below.
+type: software
 title: >-
-  create-your-infinity: A Unified Vectorized Framework for Reproducible
+  Create Your Infinity: A Unified Vectorized Framework for Reproducible
   Interactive Exploration of Escape-Time, Root-Finding, and Chaotic Dynamical
   Fractals in Computational Notebooks
+version: "3.3-audit"
+
 authors:
   - family-names: "Hernández-Gómez"
     given-names: "Fernando José"
@@ -17,26 +16,30 @@ authors:
     affiliation: >-
       Keiser University Latin American Campus (KULAC–San Marcos);
       Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)
-version: "3.3-audit"
-# doi: "10.5281/zenodo.XXXXXXX" # [PENDING: descomentar y completar tras publicar en Zenodo]
-# date-released: "2026-12-15"   # [PENDING: fecha exacta de publicación en Zenodo (YYYY-MM-DD)]
-# identifiers:
-#   - type: doi
-#     value: "10.5281/zenodo.XXXXXXX"
-#     description: "Zenodo archive for version 3.3-audit"
+
+# doi: "10.5281/zenodo.XXXXXXX" # [PENDING: Uncomment and fill in once Zenodo mints the DOI]
+# date-released: "2026-12-15"   # [PENDING: Set the exact release date on Zenodo (YYYY-MM-DD)]
+
 abstract: >-
-  Software companion of the manuscript submitted to the Revista de la Academia
-  Colombiana de Ciencias Exactas, Física y Naturales (RACCEFYN). Nineteen
-  fractals across three complexity classes (escape-time, root-finding/rational,
-  chaotic density/IFS) integrated in a single vectorized NumPy engine with an
-  interactive ipywidgets UI, packaged as a self-contained notebook. Includes a
-  compact active-set kernel (aggregate speedup ×1.83, median ×2.24 over N=50
-  runs), a warm-start strategy for strange attractors (180k→150k samples), a
-  numerical-fidelity protocol proving bit-exact equivalence under hypothesis
-  H1 (which detected a visually-invisible survivor-state defect), a pilot of
-  the adaptive compaction policy (Algorithm 3), a multiresolution box-counting
-  characterization of Julia sets, and a Lucas-parity benchmark. Fixed seeds and
-  frozen statistical outputs (verification/) support full replication.
+  This repository provides the companion software for the manuscript submitted
+  to the Revista de la Academia Colombiana de Ciencias Exactas, Físicas y
+  Naturales. Built as a self-contained computational notebook, the framework
+  brings together nineteen fractals across three complexity classes
+  (escape-time, root-finding/rational, and chaotic density/IFS) within a single
+  vectorized NumPy engine and an interactive ipywidgets interface. Key
+  components include a compact active-set kernel (achieving a ×3.79 median
+  speedup over full-plane evaluation across N=50 runs), a warm-start strategy
+  for strange attractors (×1.16 median speedup, reducing samples from 180k to
+  150k), and a float32 vs. float64 precision ablation (×1.83 speedup). To
+  ensure reliability, a numerical-fidelity protocol verifies bit-exact
+  equivalence under explicit hypotheses (H1)–(H4)—an approach that uncovered a
+  visually imperceptible survivor-state defect during testing. The suite also
+  incorporates a pilot implementation of an adaptive compaction policy
+  (Algorithm 3), a multiresolution box-counting analysis of Julia sets offering
+  a constructive negative result for Ruelle's expansion, and a Lucas-parity
+  benchmark. All experiments use fixed random seeds and frozen statistical
+  outputs (in verification/) to support full reproducibility.
+
 keywords:
   - fractals
   - escape-time algorithms
@@ -45,15 +48,17 @@ keywords:
   - NumPy
   - reproducibility
   - scientific software engineering
+
 license: MIT
 repository-code: "https://github.com/matematicas521GitHub/create-your-infinity"
 url: "https://github.com/matematicas521GitHub/create-your-infinity"
+
 preferred-citation:
   type: article
   title: >-
-    Marco vectorizado unificado para la exploración interactiva y reproducible
-    de fractales escape-time, de búsqueda de raíces y de dinámicas caóticas en
-    cuadernos computacionales
+    Un marco vectorizado unificado para la exploración interactiva y
+    reproducible de fractales de tiempo de escape, búsqueda de raíces y dinámica
+    caótica
   authors:
     - family-names: "Hernández-Gómez"
       given-names: "Fernando José"
@@ -63,47 +68,5 @@ preferred-citation:
         Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)
   journal: >-
     Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales
-    (RACCEFYN)
-  # volume: ""
-  # issue: ""
-  # year: 2026
-  # doi: ""
-  - family-names: "Hernández-Gómez"
-    given-names: "Fernando José"
-    orcid: "https://orcid.org/0000-0002-5132-2769"
-    affiliation: "Keiser University Latin American Campus (KULAC–San Marcos); Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)"
-version: 3.3-audit
-# doi: [PENDING: add after the Zenodo deposit is published, e.g. doi: 10.5281/zenodo.XXXXXXX]
-# date-released: [PENDING: set the publication date of the Zenodo deposit, e.g. 2026-12-15]
-abstract: >-
-  Software companion of the manuscript submitted to the Revista de la Academia
-  Colombiana de Ciencias Exactas, Físicas y Naturales (RACCEFYN). Nineteen
-  fractals across three complexity classes (escape-time, root-finding/rational,
-  chaotic density/IFS) integrated in a single vectorized NumPy engine with an
-  interactive ipywidgets UI, packaged as a self-contained notebook. Includes a
-  compact active-set kernel (aggregate speedup ×1.83, median ×2.24 over N=50
-  runs), a warm-start strategy for strange attractors (180k→150k samples), a
-  numerical-fidelity protocol proving bit-exact equivalence under hypothesis
-  H1 (which detected a visually-invisible survivor-state defect), a pilot of
-  the adaptive compaction policy (Algorithm 3), a multiresolution box-counting
-  characterization of Julia sets, and a Lucas-parity benchmark. Fixed seeds and
-  frozen statistical outputs (verification/) support full replication.
-keywords:
-  - fractals
-  - escape-time algorithms
-  - active-set kernel
-  - box-counting dimension
-  - NumPy
-  - reproducibility
-  - scientific software engineering
-license: MIT
-repository-code: "https://github.com/mathfest/create-your-infinity"
-preferred-citation:
-  type: article
-  title: "Marco vectorizado unificado para la exploración interactiva y reproducible de fractales escape-time, de búsqueda de raíces y de dinámicas caóticas en cuadernos computacionales"
-  authors:
-    - family-names: "Hernández-Gómez"
-      given-names: "Fernando José"
-      orcid: "https://orcid.org/0000-0002-5132-2769"
-  journal: "Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales (RACCEFYN)"
-  # volume/year/DOI: [PENDING: complete on acceptance]
+  # year: 2026 # [PENDING: Uncomment upon publication]
+  # doi: ""    # [PENDING: Add the journal DOI upon publication]
