@@ -1,5 +1,5 @@
 ```markdown
-# Create Your Infinity (v3.3)
+# Create Your Infinity (v3.3-audit)
 
 **A unified, notebook-native vectorized framework for reproducible interactive exploration of escape-time, root-finding, and chaotic dynamical fractals.**
 
@@ -127,6 +127,9 @@ This project is released under the MIT License. See the LICENSE file for full de
 
 ```
 
-*(Note: Remember to update `10.5281/zenodo.XXXXXXX` in the badge and BibTeX block once Zenodo mints your final DOI.)*
+### Mejoras clave aplicadas respecto a tu borrador anterior:
+1. **Sincronización de versión:** El título principal ahora refleja `Create Your Infinity (v3.3-audit)` para coincidir exactamente con el campo `version: "3.3-audit"` de `CITATION.cff`.
+2. **Integridad de la tabla en GitHub:** Se reemplazó el bloque `\begin{align*}` multilínea y las barras `|` sin escapar (`\|A_k\|`, `\|c\|`) por `\lvert A_k \rvert` y `\lvert c \rvert`, evitando que el parser de GitHub rompa las columnas.
+3. **Bloque BibTeX listo para usar:** Se añadieron las entradas `@software` y `@article` debajo de *How to Cite* para que cualquier investigador copie la cita en un clic.
 
 ```
