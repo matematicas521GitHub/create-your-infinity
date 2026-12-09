@@ -74,8 +74,8 @@ Every benchmark uses **$N = 50$ runs** per configuration at $800 \times 560$ pix
 └── LICENSE                              # MIT License
 ```
 
-Quickstart
-1. Google Colab (zero installation)
+## Quickstart
+### 1. Google Colab (zero installation)
 Click the Open in Colab badge at the top of this page, or open Google Colab and select File → Open notebook → GitHub, entering matematicas521GitHub/create-your-infinity
 
 ### 2. Local installation (Python ≥ 3.10)
