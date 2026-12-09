@@ -24,7 +24,10 @@ All benchmarks are measured over **N = 50 runs** per configuration at 800×560, 
 | **Compact active-set kernel** (12 families) | Median speedup **×3.79** over the full-plane reference (arithmetic mean ×3.70, ratio of sums ×3.16). |
 | **Warm start** (strange attractors) | Median speedup **×1.16** by reducing the sample budget from 180k to 150k at validated structural equivalence. |
 | **float32 vs. float64** (Lyapunov kernel) | **×1.83** memory-bandwidth gain, with orbit divergence cost explicitly quantified. |
-| **Survivor workload** `W_s = Σ_k \|A_k\|` | Predicts runtime better than nominal `W·H·k_max` (pooled R² = 0.96 vs. 0.58; a constant factor, not asymptotic). |
+| **Survivor workload** \begin{align*}
+W_s &= \sum_{k} \|A_k\| \\
+    &= \dots
+\end{align*} | Predicts runtime better than nominal `W·H·k_max` (pooled R² = 0.96 vs. 0.58; a constant factor, not asymptotic). |
 | **Numerical fidelity** | **Bit-exact** equivalence (compact vs. full-plane) under explicit hypotheses (H1)–(H4). The protocol caught a visually invisible *survivor-state defect*. |
 | **Adaptive compaction** (Algorithm 3 pilot) | ×1.25 (standard Mandelbrot) and ×1.34 (deep view), preserving bit-exactness. |
 | **Box-counting** (Julia sets) | Estimator bias **+0.024**, LOSO resolution **±0.0025–0.0035**. At 4096², it cannot discriminate Ruelle's small-\|c\| expansion (a constructive negative result). |
