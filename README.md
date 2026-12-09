@@ -76,20 +76,21 @@ Every benchmark uses **$N = 50$ runs** per configuration at $800 \times 560$ pix
 
 Quickstart
 1. Google Colab (zero installation)
-Click the Open in Colab badge at the top of this page, or open Google Colab and select File → Open notebook → GitHub, entering matematicas521GitHub/create-your-infinity.
+Click the Open in Colab badge at the top of this page, or open Google Colab and select File → Open notebook → GitHub, entering matematicas521GitHub/create-your-infinity
 
 ### 2. Local installation (Python ≥ 3.10)
 
 ```bash
-git clone https://github.com/matematicas521GitHub/create-your-infinity.git
+git clone [https://github.com/matematicas521GitHub/create-your-infinity.git](https://github.com/matematicas521GitHub/create-your-infinity.git)
 cd create-your-infinity
 pip install -r requirements.txt
 jupyter lab notebooks/CREATE_YOUR_INFINITY_3.3_MathFest.ipynb
 ```
 
-The reference environment is Python 3.12.16, NumPy 2.1.3, and Matplotlib 3.9.2 on Linux x86-64, single-threaded (`OMP_NUM_THREADS=1`).
+The reference environment is Python 3.12.16, NumPy 2.1.3, and Matplotlib 3.9.2 on Linux x86-64, single-threaded (OMP_NUM_THREADS=1).
 
 ### 3. Validation suites
+Run the entire validation suite at once via pytest:
 
 ```bash
 python tests/test_presets.py       # Applies every UI preset and mounts the check sheet
@@ -121,8 +122,8 @@ If you use this software, please cite both the software archive and the companio
   version   = {3.3-audit},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.XXXXXXX},
-  url       = {https://github.com/matematicas521GitHub/create-your-infinity}
+  doi       = {10.5281/zenodo.25025361},
+  url       = {[https://github.com/matematicas521GitHub/create-your-infinity](https://github.com/matematicas521GitHub/create-your-infinity)}
 }
 
 @article{hernandez_gomez_2026_raccefyn,
