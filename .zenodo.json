@@ -1,0 +1,38 @@
+{
+  "title": "create-your-infinity: A Unified Vectorized Framework for Reproducible Interactive Exploration of Escape-Time, Root-Finding, and Chaotic Dynamical Fractals in Computational Notebooks (v3.3-audit)",
+  "creators": [
+    {
+      "name": "Hern\u00e1ndez-G\u00f3mez, Fernando Jos\u00e9",
+      "affiliation": "Keiser University Latin American Campus (KULAC\u2013San Marcos); Universidad Nacional Aut\u00f3noma de Nicaragua, Managua (UNAN\u2013Managua)",
+      "orcid": "https://orcid.org/0000-0002-5132-2769"
+    }
+  ],
+  "description": "<p>Software companion of the manuscript submitted to the Revista de la Academia Colombiana de Ciencias Exactas, F\u00edsicas y Naturales (RACCEFYN): nineteen fractals across three complexity classes (escape-time, root-finding/rational, chaotic density/IFS) integrated in a single vectorized NumPy engine with an interactive ipywidgets UI, packaged as a self-contained Jupyter/Colab notebook.</p><p>Contents: compact active-set kernel with formalized overhead (aggregate speedup \u00d71.83, median \u00d72.24 over N=50 runs at 800\u00d7560); survivor-workload cost model (W_s = \u03a3_k|A_k|, R\u00b2=0.96 pooled); warm-start strategy for strange attractors (180k\u2192150k samples at validated structural equivalence); numerical-fidelity protocol proving bit-exact equivalence between compact and full-plane kernels for twelve families under hypothesis H1, which detected a visually-invisible survivor-state defect; pilot of the adaptive compaction policy (Algorithm 3, m_min=1, m_max=10, \u03c1_min=0.95) with bit-exact outputs; multiresolution box-counting characterization of Julia sets (bias +0.024, resolution \u00b10.002; constructive negative on Ruelle's small-|c| expansion at 4096\u00b2); Lucas-parity bitwise benchmark.</p><p>All statistical outputs backing the manuscript tables are frozen in verification/ (JSON); random seeds are fixed and documented; tests/ contains the six pytest validation suites.</p>",
+  "access_right": "open",
+  "license": "mit",
+  "upload_type": "software",
+  "version": "3.3-audit",
+  "language": "eng",
+  "keywords": [
+    "fractals",
+    "escape-time algorithms",
+    "active-set kernel",
+    "box-counting dimension",
+    "NumPy",
+    "reproducibility",
+    "scientific software engineering",
+    "dynamical systems"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mathfest/create-your-infinity",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Preferred citation in CITATION.cff. Fixed seeds and N=50 benchmark protocol documented in README.md. DOI of this Zenodo record: cite the concept DOI to refer to all versions.",
+  "subjects": [
+    {"term": "FOS: Computer and information sciences", "identifier": "http://www.oecd.org/science/inno/38235147.pdf", "scheme": "url"},
+    {"term": "FOS: Mathematics", "identifier": "http://www.oecd.org/science/inno/38235147.pdf", "scheme": "url"}
+  ]
+}

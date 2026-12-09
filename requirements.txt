@@ -1,0 +1,12 @@
+# CREATE YOUR INFINITY 3.3 - reproducibility requirements
+# Versions verified in the environment where the manuscript benchmarks ran;
+# floors accept recent Colab/Jupyter distributions.
+numpy>=2.1
+matplotlib>=3.9
+scipy>=1.14
+pillow>=11.0
+ipywidgets>=8.0
+ipyevents>=2.0
+ipython>=8.0
+nbformat>=5.10
+pytest>=8.0
