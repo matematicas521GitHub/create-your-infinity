@@ -1,4 +1,3 @@
-```markdown
 # CREATE YOUR INFINITY (software 3.3)
 
 **A unified, notebook-native vectorized framework for reproducible interactive exploration of escape-time, root-finding, and chaotic dynamical fractals in computational notebooks.**
@@ -46,23 +45,20 @@ All benchmarks are measured over **N = 50 runs** per configuration at 800×560, 
 ├── verification/                        # Frozen statistical outputs (JSON/CSV/logs) backing every manuscript table
 ├── figs/                                # Publication figures (300 dpi PNG)
 └── tmp/                                 # Scratch directory generated locally during experiment runs
-
 ```
 
 ## Quickstart
 
-**Google Colab (zero install):**
-
+**Google Colab (zero install):**  
 Click the **Open in Colab** badge at the top of this page, or open the notebook via `File → Open notebook → GitHub → matematicas521GitHub/create-your-infinity`.
 
 **Local installation (Python ≥ 3.10):**
 
 ```bash
-git clone [https://github.com/matematicas521GitHub/create-your-infinity.git](https://github.com/matematicas521GitHub/create-your-infinity.git)
+git clone https://github.com/matematicas521GitHub/create-your-infinity.git
 cd create-your-infinity
 pip install -r requirements.txt
 jupyter lab notebooks/CREATE_YOUR_INFINITY_3.3_MathFest.ipynb
-
 ```
 
 **Run the validation suites:**
@@ -74,7 +70,6 @@ python tests/test_candidatos.py    # Candidate fractals
 python tests/test_notebook_e2e.py  # Notebook end-to-end
 python tests/test_ui.py            # Legacy UI
 python tests/test_ui_33.py         # v3.3 UI
-
 ```
 
 ## Reproducibility & FAIR compliance
@@ -88,32 +83,16 @@ This repository follows the FAIR principles for scientific software:
 
 ## How to cite
 
-If you use this software in your research, please cite both the companion manuscript and the software archive. Machine-readable citation metadata is provided in `CITATION.cff` and `.zenodo.json`.
+If you use this software in your research, please cite both the companion manuscript and the software archive. Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
 
 Once minted, the permanent DOI for the `v3.3-audit` snapshot will be `10.5281/zenodo.XXXXXXX`.
 
 ## Contact
 
-**Fernando José Hernández-Gómez**
-
-Keiser University Latin American Campus (KULAC–San Marcos) & Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)
-
+**Fernando José Hernández-Gómez**  
+Keiser University Latin American Campus (KULAC–San Marcos) & Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)  
 Email: `matematicas527@gmail.com` | ORCID: [0000-0002-5132-2769](https://orcid.org/0000-0002-5132-2769)
 
 ## License
 
-This project is licensed under the MIT License — see the LICENSE file for details.
-
-```
-
-### Pasos para aplicar el cambio en GitHub
-1. Haz clic en el ícono del lápiz (**Edit this file**) en la esquina superior derecha de [README.md](https://github.com/matematicas521GitHub/create-your-infinity/tree/main).
-2. Selecciona todo el contenido (`Ctrl + A`), pégalo y revisa la pestaña **Preview** para confirmar que no quede ningún texto sobrante al final.
-3. Haz clic en **Commit changes...** con el mensaje: `docs: clean final README with Colab badge and isolated contrasts`.
-
-<ElicitationsGroup message="¿Cómo quieres continuar con la publicación científica del repositorio?">
-  <Elicitation label="Auditar CITATION.cff y .zenodo.json antes de acuñar el DOI" query="Revisa y actualiza CITATION.cff y .zenodo.json en matematicas521GitHub/create-your-infinity para asegurar que coincidan con el README.md y el release v3.3-audit."/>
-  <Elicitation label="Redactar las notas del Release v3.3-audit en GitHub" query="Redacta el título y las notas de lanzamiento listas para publicar el Release v3.3-audit en matematicas521GitHub/create-your-infinity."/>
-</ElicitationsGroup>
-
-```
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
