@@ -1,72 +1,47 @@
 cff-version: 1.2.0
-message: >-
-  If you use this software in your research, please cite both the software
-  archive on Zenodo and the accompanying manuscript below.
+title: "CREATE YOUR INFINITY: A Unified Vectorized Framework for Reproducible Interactive Exploration of Escape-Time, Root-Finding, and Chaotic Dynamical Fractals in Computational Notebooks"
+message: "If you use this software, benchmark logs, or validation suite in your research, please cite both the software release and the associated article as below."
 type: software
-title: >-
-  Create Your Infinity: A Unified Vectorized Framework for Reproducible
-  Interactive Exploration of Escape-Time, Root-Finding, and Chaotic Dynamical
-  Fractals in Computational Notebooks
-version: "3.3-audit"
-doi: "10.5281/zenodo.25025361"
-date-released: "2026-12-09"
-
 authors:
   - family-names: "Hernández-Gómez"
     given-names: "Fernando José"
     orcid: "https://orcid.org/0000-0002-5132-2769"
-    affiliation: >-
-      Keiser University Latin American Campus (KULAC–San Marcos);
-      Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)
-
-abstract: >-
-  This repository provides the companion software for the manuscript submitted
-  to the Revista de la Academia Colombiana de Ciencias Exactas, Físicas y
-  Naturales. Built as a self-contained computational notebook, the framework
-  brings together nineteen fractals across three complexity classes
-  (escape-time, root-finding/rational, and chaotic density/IFS) within a single
-  vectorized NumPy engine and an interactive ipywidgets interface. Key
-  components include a compact active-set kernel (achieving a ×3.79 median
-  speedup over full-plane evaluation across N=50 runs), a warm-start strategy
-  for strange attractors (×1.16 median speedup, reducing samples from 180k to
-  150k), and a float32 vs. float64 precision ablation (×1.83 speedup). To
-  ensure reliability, a numerical-fidelity protocol verifies bit-exact
-  equivalence under explicit hypotheses (H1)–(H4)—an approach that uncovered a
-  visually imperceptible survivor-state defect during testing. The suite also
-  incorporates a pilot implementation of an adaptive compaction policy
-  (Algorithm 3), a multiresolution box-counting analysis of Julia sets offering
-  a constructive negative result for Ruelle's expansion, and a Lucas-parity
-  benchmark. All experiments use fixed random seeds and frozen statistical
-  outputs (in verification/) to support full reproducibility.
-
-keywords:
-  - fractals
-  - escape-time algorithms
-  - active-set kernel
-  - box-counting dimension
-  - NumPy
-  - reproducibility
-  - scientific software engineering
-
-license: MIT
+    email: "matematicas527@gmail.com"
+    affiliation: "Keiser University Latin American Campus (KULAC–San Marcos) & Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)"
+version: "3.3.1-audit"
+date-released: "2026-12-10"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25025360"
+    description: "Concept DOI representing all versions of CREATE YOUR INFINITY"
+  - type: doi
+    value: "10.5281/zenodo.25025361"
+    description: "Version DOI for release v3.3.1-audit"
 repository-code: "https://github.com/matematicas521GitHub/create-your-infinity"
 url: "https://github.com/matematicas521GitHub/create-your-infinity"
-
+license: "MIT"
+keywords:
+  - fractal visualization
+  - escape-time algorithms
+  - active-set kernels
+  - box-counting dimension
+  - Lucas' Theorem
+  - scientific software engineering
+  - reproducible computational notebooks
+  - NumPy
+abstract: >-
+  A unified, notebook-native vectorized NumPy framework (software 3.3, build 3.3.1,
+  release v3.3.1-audit) integrating nineteen fractals across three algorithmic families
+  (escape-time, root-finding, and chaotic density/IFS) under identical instrumentation
+  for bit-exact numerical fidelity, survivor-workload scaling, and multiresolution
+  box-counting characterization.
 preferred-citation:
   type: article
-  title: >-
-    Un marco vectorizado unificado para la exploración interactiva y
-    reproducible de fractales de tiempo de escape, búsqueda de raíces y dinámica
-    caótica
   authors:
     - family-names: "Hernández-Gómez"
       given-names: "Fernando José"
       orcid: "https://orcid.org/0000-0002-5132-2769"
-      affiliation: >-
-        Keiser University Latin American Campus (KULAC–San Marcos);
-        Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)
-  journal: >-
-    Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales
+  title: "A Unified Vectorized Framework for Reproducible Interactive Exploration of Escape-Time, Root-Finding, and Chaotic Dynamical Fractals in Computational Notebooks"
+  journal: "Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales"
   year: 2026
-  status: submitted
-  # doi: "10.XXXX/XXXXX" # Uncomment and add the journal DOI upon publication
+  notes: "Submitted manuscript; accompanying software and verification logs archived at Zenodo (DOI: 10.5281/zenodo.25025360)."
