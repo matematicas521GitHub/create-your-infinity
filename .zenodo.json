@@ -1,47 +1,42 @@
 {
-  "title": "Create Your Infinity: A Unified Vectorized Framework for Reproducible Interactive Exploration of Escape-Time, Root-Finding, and Chaotic Dynamical Fractals in Computational Notebooks (v3.3.1-audit)",
-  "publication_date": "2026-12-09",
+  "title": "CREATE YOUR INFINITY (v3.3.1-audit): Unified Vectorized Fractal Engine, Bit-Exact Fidelity Protocol, and Verification Logs",
+  "description": "<p>Reproducible software release (software 3.3, build 3.3.1, tag <code>v3.3.1-audit</code>) accompanying the manuscript <em>\"A Unified Vectorized Framework for Reproducible Interactive Exploration of Escape-Time, Root-Finding, and Chaotic Dynamical Fractals in Computational Notebooks\"</em> (submitted to <em>Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales</em>).</p><p>Includes:</p><ul><li>Modular vectorized NumPy engine (<code>f33_core.py</code>), interactive <code>ipywidgets</code> interface (<code>f33_ui.py</code>), gallery renderer (<code>f33_galeria.py</code>), and self-contained Jupyter/Colab notebook (<code>notebooks/CREATE_YOUR_INFINITY_3.3_MathFest.ipynb</code>) covering 19 fractals and 42 presets.</li><li>Six runnable verification suites in <code>tests/</code> auditing bit-exact kernel equivalence under platform hypotheses (H1)–(H2) and program property (P).</li><li>Frozen raw benchmark logs (<em>N</em> = 50 interleaved runs), survivor-workload decay regressions, warm-start distributional metrics, multiresolution box-counting curves, and Lucas parity benchmarks in <code>verification/</code>.</li><li>Reproducible figure generation script (<code>experiments/paper_figs.py</code>) and publication figures in <code>figs/</code>.</li></ul>",
+  "upload_type": "software",
+  "version": "3.3.1-audit",
+  "publication_date": "2026-12-10",
   "creators": [
     {
       "name": "Hernández-Gómez, Fernando José",
-      "affiliation": "Keiser University Latin American Campus (KULAC–San Marcos); Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)",
+      "affiliation": "Keiser University Latin American Campus (KULAC–San Marcos) & Universidad Nacional Autónoma de Nicaragua, Managua (UNAN–Managua)",
       "orcid": "0000-0002-5132-2769"
     }
   ],
-  "description": "<p>Software companion of the manuscript submitted to the <em>Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales</em> (RACCEFYN): nineteen fractals across three complexity classes (escape-time, root-finding/rational, chaotic density/IFS) integrated in a single vectorized NumPy engine with an interactive ipywidgets UI, packaged as a self-contained Jupyter/Colab notebook.</p><p>Contents: compact active-set kernel with formalized overhead (median speedup ×3.79, arithmetic mean ×3.70, ratio of sums ×3.16 over N=50 runs at 800×560); survivor-workload cost model (W_s = Σ_k|A_k|, R²=0.96 pooled); warm-start strategy for strange attractors (×1.16 median speedup, 180k→150k samples at validated structural equivalence); float32 vs. float64 precision ablation (×1.83 speedup); numerical-fidelity protocol proving bit-exact equivalence between compact and full-plane kernels for twelve families under hypotheses (H1)–(H4), which detected a visually imperceptible survivor-state defect; pilot of the adaptive compaction policy (Algorithm 3, m_min=1, m_max=10, ρ_min=0.95) with bit-exact outputs; multiresolution box-counting characterization of Julia sets (bias +0.024, sensitivity 0.0025–0.0035; constructive negative result on Ruelle's small-|c| expansion at 4096²); Lucas-parity bitwise benchmark.</p><p>All statistical outputs backing the manuscript tables are frozen in verification/ (JSON/CSV/logs); random seeds are fixed and documented; tests/ contains the six pytest validation suites.</p>",
+  "license": "MIT",
   "access_right": "open",
-  "license": "mit",
-  "upload_type": "software",
-  "version": "3.3.1-audit",
   "language": "eng",
   "keywords": [
-    "fractals",
+    "fractal visualization",
     "escape-time algorithms",
-    "active-set kernel",
+    "active-set kernels",
     "box-counting dimension",
-    "NumPy",
-    "reproducibility",
+    "Lucas' Theorem",
     "scientific software engineering",
-    "dynamical systems"
+    "reproducible research",
+    "NumPy",
+    "Jupyter"
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/matematicas521GitHub/create-your-infinity",
+      "identifier": "https://github.com/matematicas521GitHub/create-your-infinity/tree/v3.3.1-audit",
       "relation": "isSupplementTo",
-      "scheme": "url"
-    }
-  ],
-  "notes": "Preferred citation in CITATION.cff. Fixed seeds and N=50 benchmark protocol documented in README.md. Concept DOI (all versions): 10.5281/zenodo.25025360.",
-  "subjects": [
-    {
-      "term": "FOS: Computer and information sciences",
-      "identifier": "http://www.oecd.org/science/inno/38235147.pdf",
-      "scheme": "url"
+      "scheme": "url",
+      "resource_type": "software"
     },
     {
-      "term": "FOS: Mathematics",
-      "identifier": "http://www.oecd.org/science/inno/38235147.pdf",
-      "scheme": "url"
+      "identifier": "10.5281/zenodo.25025360",
+      "relation": "isVersionOf",
+      "scheme": "doi",
+      "resource_type": "software"
     }
   ]
 }
